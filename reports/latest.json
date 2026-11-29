@@ -1,24 +1,24 @@
 {
- "quando": "2026-11-29T07:21:07Z",
+ "quando": "2026-11-29T20:28:28Z",
  "categoria": "Grand Theft Auto VI",
  "game_id": "1867279146",
  "janela_h": 24,
  "log": [
-  "categoria: 795 clipes",
-  "lives pt ao vivo: 482; suspeitos pelo titulo: 1",
-  "clipes extras de streamers BR: 299",
+  "categoria: 796 clipes",
+  "lives pt ao vivo: 485; suspeitos pelo titulo: 1",
+  "clipes extras de streamers BR: 445",
   "idioma checado pelo audio: 6 clipes"
  ],
  "stats": {
   "pt": {
-   "novos": 26,
-   "no_banco": 494,
-   "minutos_no_banco": 297.8
+   "novos": 34,
+   "no_banco": 520,
+   "minutos_no_banco": 311.9
   },
   "en": {
-   "novos": 71,
-   "no_banco": 1200,
-   "minutos_no_banco": 720.2
+   "novos": 74,
+   "no_banco": 1147,
+   "minutos_no_banco": 689.0
   }
  },
  "api_calls": 167,
@@ -282,6 +282,26 @@
     "video_id": "2942523759",
     "view_count": 585,
     "vod_offset": 10409
+   },
+   {
+    "broadcaster_id": "28579002",
+    "broadcaster_name": "Cellbit",
+    "created_at": "2026-11-28T23:04:45Z",
+    "creator_name": "coniaxcombo",
+    "duration": 21.1,
+    "found_at": "2026-11-29T07:21:07Z",
+    "id": "YummyDifferentHabaneroFutureMan-7Cyadhxn-wzwuTmT",
+    "is_featured": false,
+    "lang": "pt",
+    "lang_src": "streamer(tag)",
+    "language": "pt",
+    "score": 676.0,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fabf882e-8eed-4f0a-a987-475a4f4bc9ec/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "👀👀👀 must have been the wind",
+    "url": "https://www.twitch.tv/cellbit/clip/YummyDifferentHabaneroFutureMan-7Cyadhxn-wzwuTmT",
+    "video_id": "2943586689",
+    "view_count": 538,
+    "vod_offset": 10788
    },
    {
     "broadcaster_id": "503972251",
@@ -584,6 +604,25 @@
     "vod_offset": 6378
    },
    {
+    "broadcaster_id": "737646445",
+    "broadcaster_name": "JunLiee",
+    "created_at": "2026-11-28T22:31:45Z",
+    "creator_name": "soledby_ssyt",
+    "duration": 30,
+    "found_at": "2026-11-29T07:21:07Z",
+    "id": "PlainSnappyDadCoolCat-YgnIc_jxvKg1J4uy",
+    "is_featured": false,
+    "lang": "pt",
+    "lang_src": "tag",
+    "language": "pt",
+    "score": 412.7,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5729480b-e2e3-41ca-aeee-4bd0bebf0a10/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "''Bunda de um velho''",
+    "url": "https://www.twitch.tv/junliee/clip/PlainSnappyDadCoolCat-YgnIc_jxvKg1J4uy",
+    "video_id": "",
+    "view_count": 330
+   },
+   {
     "broadcaster_id": "38244180",
     "broadcaster_name": "alanzoka",
     "created_at": "2026-11-23T20:45:40Z",
@@ -763,25 +802,6 @@
     "vod_offset": 31569
    },
    {
-    "broadcaster_id": "530849119",
-    "broadcaster_name": "hiyo",
-    "created_at": "2026-11-22T08:26:29Z",
-    "creator_name": "aldomendes_vrall",
-    "duration": 19.6,
-    "found_at": "2026-11-22T19:34:16Z",
-    "id": "TenderMoralBadgerGOWSkull-1iIxjfym0_dlugXn",
-    "is_featured": false,
-    "lang": "pt",
-    "lang_src": "streamer(tag)",
-    "language": "pt",
-    "score": 366.8,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/748ff8c8-b6a4-476f-b272-32a60351b660/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "eu consigo voar......",
-    "url": "https://www.twitch.tv/hiyo/clip/TenderMoralBadgerGOWSkull-1iIxjfym0_dlugXn",
-    "video_id": "",
-    "view_count": 296
-   },
-   {
     "broadcaster_id": "38244180",
     "broadcaster_name": "alanzoka",
     "created_at": "2026-11-25T15:37:39Z",
@@ -800,26 +820,6 @@
     "video_id": "2940381916",
     "view_count": 276,
     "vod_offset": 1718
-   },
-   {
-    "broadcaster_id": "38244180",
-    "broadcaster_name": "alanzoka",
-    "created_at": "2026-11-23T20:53:05Z",
-    "creator_name": "SARRAZINCOMZ",
-    "duration": 30,
-    "found_at": "2026-11-23T23:51:10Z",
-    "id": "BlitheCrypticSangBCWarrior-ku4IDAjbIz4_-Xzy",
-    "is_featured": false,
-    "lang": "pt",
-    "lang_src": "streamer(tag)",
-    "language": "pt",
-    "score": 360.1,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/62e4a39a-4043-4c80-80b5-29de12e31d12/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "olha esse cara mano",
-    "url": "https://www.twitch.tv/alanzoka/clip/BlitheCrypticSangBCWarrior-ku4IDAjbIz4_-Xzy",
-    "video_id": "2938467977",
-    "view_count": 257,
-    "vod_offset": 15128
    }
   ],
   "en": [
@@ -1124,26 +1124,6 @@
     "vod_offset": 20455
    },
    {
-    "broadcaster_id": "142132586",
-    "broadcaster_name": "WoolieVersus",
-    "created_at": "2026-11-22T08:09:56Z",
-    "creator_name": "Torak49",
-    "duration": 60,
-    "found_at": "2026-11-22T19:34:16Z",
-    "id": "ImpartialSeductiveOrangeEleGiggle-UMDD_bE-Q7q3rN3X",
-    "is_featured": false,
-    "lang": "en",
-    "lang_src": "tag",
-    "language": "en",
-    "score": 7634.9,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d9be0fbd-b280-40f5-8a89-1012ef372f0b/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "Reggie folds",
-    "url": "https://www.twitch.tv/woolieversus/clip/ImpartialSeductiveOrangeEleGiggle-UMDD_bE-Q7q3rN3X",
-    "video_id": "2936501633",
-    "view_count": 6174,
-    "vod_offset": 10495
-   },
-   {
     "broadcaster_id": "267160288",
     "broadcaster_name": "caseoh_",
     "created_at": "2026-11-23T13:59:35Z",
@@ -1204,26 +1184,6 @@
     "vod_offset": 28844
    },
    {
-    "id": "ApatheticAggressiveMosquitoPMSTwin-BgNaFk2wKrgHK9-g",
-    "url": "https://www.twitch.tv/zoreee/clip/ApatheticAggressiveMosquitoPMSTwin-BgNaFk2wKrgHK9-g",
-    "broadcaster_id": "608875668",
-    "broadcaster_name": "ZoReee",
-    "creator_name": "ZoReee",
-    "video_id": "2942733833",
-    "vod_offset": 11832,
-    "title": "The Worst Cow Fail in GTA6",
-    "view_count": 3835,
-    "created_at": "2026-11-28T22:23:11Z",
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0788ef70-6274-4ae1-855a-3461e09c975e/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "duration": 16.8,
-    "language": "en",
-    "lang": "en",
-    "lang_src": "tag",
-    "score": 5933.3,
-    "is_featured": false,
-    "found_at": "2026-11-29T07:21:07Z"
-   },
-   {
     "broadcaster_id": "691019568",
     "broadcaster_name": "Promised_Consort_Abearbis",
     "created_at": "2026-11-23T08:55:39Z",
@@ -1282,6 +1242,26 @@
     "video_id": "2941383016",
     "view_count": 3974,
     "vod_offset": 8836
+   },
+   {
+    "broadcaster_id": "608875668",
+    "broadcaster_name": "ZoReee",
+    "created_at": "2026-11-28T22:23:11Z",
+    "creator_name": "ZoReee",
+    "duration": 16.8,
+    "found_at": "2026-11-29T07:21:07Z",
+    "id": "ApatheticAggressiveMosquitoPMSTwin-BgNaFk2wKrgHK9-g",
+    "is_featured": false,
+    "lang": "en",
+    "lang_src": "tag",
+    "language": "en",
+    "score": 5197.4,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0788ef70-6274-4ae1-855a-3461e09c975e/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "The Worst Cow Fail in GTA6",
+    "url": "https://www.twitch.tv/zoreee/clip/ApatheticAggressiveMosquitoPMSTwin-BgNaFk2wKrgHK9-g",
+    "video_id": "2942733833",
+    "view_count": 4161,
+    "vod_offset": 11832
    },
    {
     "broadcaster_id": "43683025",
@@ -1401,26 +1381,6 @@
     "url": "https://www.twitch.tv/vinesauce/clip/AuspiciousBrainyOrcaPupper-5eiY5qb-FEoyrOU4",
     "video_id": "",
     "view_count": 2721
-   },
-   {
-    "broadcaster_id": "23936415",
-    "broadcaster_name": "Jerma985",
-    "created_at": "2026-11-22T20:07:11Z",
-    "creator_name": "bluupigerms",
-    "duration": 59.4,
-    "found_at": "2026-11-23T07:31:21Z",
-    "id": "InventiveRelievedHerringHassanChop-Z4105qYJddi_wfru",
-    "is_featured": false,
-    "lang": "en",
-    "lang_src": "tag",
-    "language": "en",
-    "score": 3664.0,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d2d2083d-24da-4b67-90aa-34a20123fc95/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "friendship denied :(",
-    "url": "https://www.twitch.tv/jerma985/clip/InventiveRelievedHerringHassanChop-Z4105qYJddi_wfru",
-    "video_id": "2937408089",
-    "view_count": 2531,
-    "vod_offset": 14762
    },
    {
     "broadcaster_id": "411377640",
@@ -1543,25 +1503,6 @@
     "vod_offset": 26082
    },
    {
-    "broadcaster_id": "220476955",
-    "broadcaster_name": "IShowSpeed",
-    "created_at": "2026-11-22T17:23:53Z",
-    "creator_name": "doktaclips",
-    "duration": 30,
-    "found_at": "2026-11-23T07:31:21Z",
-    "id": "DiligentCloudyAnteaterRlyTho-wToiIPYE4haHsuxU",
-    "is_featured": false,
-    "lang": "en",
-    "lang_src": "tag",
-    "language": "en",
-    "score": 3245.0,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0c468e22-993f-4716-9ee3-f75522517f74/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "speed finds ALIEN in gta",
-    "url": "https://www.twitch.tv/ishowspeed/clip/DiligentCloudyAnteaterRlyTho-wToiIPYE4haHsuxU",
-    "video_id": "",
-    "view_count": 2365
-   },
-   {
     "broadcaster_id": "262236323",
     "broadcaster_name": "Dunc",
     "created_at": "2026-11-24T09:46:10Z",
@@ -1620,6 +1561,66 @@
     "video_id": "2941461420",
     "view_count": 2204,
     "vod_offset": 10127
+   },
+   {
+    "broadcaster_id": "207813352",
+    "broadcaster_name": "HasanAbi",
+    "created_at": "2026-11-22T23:20:50Z",
+    "creator_name": "KannabisMajoris",
+    "duration": 21.9,
+    "found_at": "2026-11-23T07:31:21Z",
+    "id": "AdorableGenerousDootTheRinger-RxNBAdOhh2-dC7ws",
+    "is_featured": false,
+    "lang": "en",
+    "lang_src": "tag",
+    "language": "en",
+    "score": 2945.6,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4a546d6a-2c36-4375-848e-728cfa68d372/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "Lexie Shoaibi reacts to real life Florida boy",
+    "url": "https://www.twitch.tv/hasanabi/clip/AdorableGenerousDootTheRinger-RxNBAdOhh2-dC7ws",
+    "video_id": "2937602356",
+    "view_count": 1853,
+    "vod_offset": 12555
+   },
+   {
+    "broadcaster_id": "56649026",
+    "broadcaster_name": "Quin69",
+    "created_at": "2026-11-27T20:58:55Z",
+    "creator_name": "aCaptainPotato",
+    "duration": 36.6,
+    "found_at": "2026-11-28T07:43:16Z",
+    "id": "StormyThankfulHamburgerMoreCowbell-RREUCZR4iWXU7A0Q",
+    "is_featured": false,
+    "lang": "en",
+    "lang_src": "tag",
+    "language": "en",
+    "score": 2926.6,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/142a14b0-a8f7-4e81-947e-4fdaf68f87ba/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "Clowneg escape",
+    "url": "https://www.twitch.tv/quin69/clip/StormyThankfulHamburgerMoreCowbell-RREUCZR4iWXU7A0Q",
+    "video_id": "2942286375",
+    "view_count": 2360,
+    "vod_offset": 20005
+   },
+   {
+    "broadcaster_id": "563908141",
+    "broadcaster_name": "Joe_Bartolozzi",
+    "created_at": "2026-11-28T20:57:58Z",
+    "creator_name": "afkfrancis1",
+    "duration": 18.3,
+    "found_at": "2026-11-29T07:21:07Z",
+    "id": "ArbitraryAntediluvianEchidnaTheTarFu-NupzY7-qBLkUeA0U",
+    "is_featured": false,
+    "lang": "en",
+    "lang_src": "tag",
+    "language": "en",
+    "score": 2765.6,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/71794f2d-e327-44fc-a190-283fc66dce29/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "rough WHAT",
+    "url": "https://www.twitch.tv/joe_bartolozzi/clip/ArbitraryAntediluvianEchidnaTheTarFu-NupzY7-qBLkUeA0U",
+    "video_id": "2943427718",
+    "view_count": 2239,
+    "vod_offset": 12535
    }
   ]
  }
