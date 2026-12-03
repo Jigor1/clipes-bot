@@ -490,6 +490,16 @@
   "src": "tag",
   "viewers": 3
  },
+ "101296249": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "mrbrites",
+  "src": "tag",
+  "viewers": 0
+ },
  "1013030989": {
   "lang": "pt",
   "last_seen": "2026-11-16T21:59:02Z",
@@ -544,6 +554,16 @@
   "lang": "pt",
   "last_seen": "2026-11-23T07:31:21Z",
   "name": "zereguines",
+  "src": "tag",
+  "viewers": 1
+ },
+ "1015548146": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "domregadas",
   "src": "tag",
   "viewers": 1
  },
@@ -625,10 +645,10 @@
   "viewers": 3
  },
  "1017290688": {
-  "lang": "?pt",
-  "last_seen": "2026-11-30T08:11:33Z",
-  "name": "nalewkagaming",
-  "src": "titulo",
+  "lang": "outro",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "NalewkaGaming",
+  "src": "audio",
   "viewers": 76
  },
  "1017587596": {
@@ -710,10 +730,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "mandrak3pro",
   "src": "tag",
-  "viewers": 1
+  "viewers": 3
  },
  "1019289174": {
   "games": [
@@ -787,10 +807,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-27T21:13:44Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "igorbay0",
   "src": "tag",
-  "viewers": 20
+  "viewers": 18
  },
  "1022859374": {
   "games": [
@@ -811,6 +831,16 @@
   "name": "zkitsuney",
   "src": "tag",
   "viewers": 11
+ },
+ "102325046": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "bazucagamer",
+  "src": "tag",
+  "viewers": 1
  },
  "102357667": {
   "games": [
@@ -1350,6 +1380,26 @@
   "src": "tag",
   "viewers": 69
  },
+ "104188947": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "terminal_13",
+  "src": "tag",
+  "viewers": 3
+ },
+ "1042350507": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "ronnyclisboa",
+  "src": "tag",
+  "viewers": 0
+ },
  "104320683": {
   "games": [
    "1867279146"
@@ -1359,6 +1409,16 @@
   "name": "move_mind",
   "src": "tag",
   "viewers": 1687
+ },
+ "1043604055": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "o_chavxsz",
+  "src": "tag",
+  "viewers": 0
  },
  "104376767": {
   "games": [
@@ -1436,7 +1496,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "victor_shadow",
   "src": "tag",
   "viewers": 1
@@ -1527,17 +1587,17 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-29T20:28:28Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "feefinha_",
   "src": "tag",
-  "viewers": 159
+  "viewers": 36
  },
  "1049161203": {
   "games": [
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "babayaga_death",
   "src": "tag",
   "viewers": 1
@@ -1604,10 +1664,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-19T20:31:35Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "gshiba",
   "src": "tag",
-  "viewers": 108
+  "viewers": 88
  },
  "1051848466": {
   "lang": "pt",
@@ -1629,6 +1689,16 @@
   "name": "domalvovo",
   "src": "tag",
   "viewers": 21
+ },
+ "1052492561": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "gilvan_19",
+  "src": "tag",
+  "viewers": 1
  },
  "1053500428": {
   "lang": "pt",
@@ -1746,7 +1816,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-26T08:14:30Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "mad_jhonny",
   "src": "tag",
   "viewers": 1
@@ -2160,6 +2230,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "1071895116": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "oliverzerah",
+  "src": "tag",
+  "viewers": 2
+ },
  "1072602053": {
   "games": [
    "1867279146"
@@ -2234,6 +2314,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "1075466046": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "destreorbc",
+  "src": "tag",
+  "viewers": 1
+ },
  "1075486374": {
   "games": [
    "1867279146"
@@ -2305,6 +2395,16 @@
   "src": "tag",
   "viewers": 12
  },
+ "1079115337": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "bruninhooo1299",
+  "src": "tag",
+  "viewers": 1
+ },
  "1079377137": {
   "lang": "pt",
   "last_seen": "2026-11-14T09:55:19Z",
@@ -2334,10 +2434,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-24T22:23:25Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "seuantoniorp",
   "src": "tag",
-  "viewers": 25
+  "viewers": 148
  },
  "1081875759": {
   "games": [
@@ -2492,6 +2592,16 @@
   "name": "albertinholima",
   "src": "tag",
   "viewers": 2
+ },
+ "1090033452": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "dani98vieira",
+  "src": "tag",
+  "viewers": 1
  },
  "109044797": {
   "games": [
@@ -3009,6 +3119,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "110419317": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "phbellorio",
+  "src": "tag",
+  "viewers": 1
+ },
  "1104215572": {
   "games": [
    "1867279146"
@@ -3071,10 +3191,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-22T06:42:18Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "raposojv",
   "src": "tag",
-  "viewers": 3
+  "viewers": 4
  },
  "110698897": {
   "games": [
@@ -3085,6 +3205,16 @@
   "name": "obstinatus1",
   "src": "tag",
   "viewers": 23
+ },
+ "1107013838": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "guri_loyal",
+  "src": "tag",
+  "viewers": 1
  },
  "1107123200": {
   "lang": "pt",
@@ -3156,11 +3286,14 @@
   "viewers": 1
  },
  "1109689530": {
+  "games": [
+   "1867279146"
+  ],
   "lang": "pt",
-  "last_seen": "2026-11-16T21:59:02Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "cooachsander",
   "src": "tag",
-  "viewers": 59
+  "viewers": 35
  },
  "1109720031": {
   "games": [
@@ -3426,6 +3559,16 @@
   "src": "tag",
   "viewers": 0
  },
+ "1119553719": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "tressemaster",
+  "src": "tag",
+  "viewers": 2
+ },
  "1119852584": {
   "games": [
    "1867279146"
@@ -3445,6 +3588,16 @@
   "name": "iarawiski",
   "src": "tag",
   "viewers": 20
+ },
+ "112089087": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "udocinho",
+  "src": "tag",
+  "viewers": 15
  },
  "112271354": {
   "games": [
@@ -3525,10 +3678,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T07:43:16Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "jotavelsc8",
   "src": "tag",
-  "viewers": 28
+  "viewers": 22
  },
  "112613876": {
   "lang": "outro",
@@ -3785,6 +3938,16 @@
   "src": "tag",
   "viewers": 3
  },
+ "113361110": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "icuratv",
+  "src": "tag",
+  "viewers": 1
+ },
  "1134552445": {
   "games": [
    "1867279146"
@@ -3851,6 +4014,16 @@
   "name": "mdubiel",
   "src": "tag",
   "viewers": 3
+ },
+ "1137403742": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "rpd23_gamer",
+  "src": "tag",
+  "viewers": 2
  },
  "113781177": {
   "games": [
@@ -3936,6 +4109,16 @@
   "src": "tag",
   "viewers": 3
  },
+ "1141022031": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "chiicoiins",
+  "src": "tag",
+  "viewers": 3
+ },
  "114164726": {
   "lang": "?pt",
   "last_seen": "2026-11-23T23:51:10Z",
@@ -3949,6 +4132,16 @@
   "name": "eltitoyoutube",
   "src": "titulo",
   "viewers": 24
+ },
+ "1141878906": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "taichifps1",
+  "src": "tag",
+  "viewers": 1
  },
  "114270891": {
   "games": [
@@ -4193,6 +4386,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "1156333266": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "jotasantosz",
+  "src": "tag",
+  "viewers": 2
+ },
  "115701817": {
   "lang": "outro",
   "last_seen": "2026-11-16T21:59:02Z",
@@ -4219,6 +4422,16 @@
   "name": "tkz_vlr",
   "src": "tag",
   "viewers": 4
+ },
+ "1157892466": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "nakaleojp",
+  "src": "tag",
+  "viewers": 0
  },
  "1158372889": {
   "games": [
@@ -4576,6 +4789,26 @@
   "src": "tag",
   "viewers": 5
  },
+ "117421743": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "mitog0uken",
+  "src": "tag",
+  "viewers": 1
+ },
+ "117520701": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "mestrecaca",
+  "src": "tag",
+  "viewers": 1
+ },
  "1175586344": {
   "games": [
    "1867279146"
@@ -4611,10 +4844,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-20T07:13:43Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "aggeo",
   "src": "tag",
-  "viewers": 29
+  "viewers": 11
  },
  "1177083593": {
   "games": [
@@ -4661,10 +4894,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-18T20:28:21Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "bl4kebk",
   "src": "tag",
-  "viewers": 2
+  "viewers": 0
  },
  "1179928164": {
   "games": [
@@ -4874,6 +5107,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "119707813": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "chicosousa2520",
+  "src": "tag",
+  "viewers": 0
+ },
  "119764983": {
   "games": [
    "1867279146"
@@ -4991,12 +5234,22 @@
   "src": "tag",
   "viewers": 23
  },
+ "120558884": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "multtii",
+  "src": "tag",
+  "viewers": 1
+ },
  "1206120864": {
   "games": [
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-30T08:11:33Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "tkzin159",
   "src": "tag",
   "viewers": 1
@@ -5090,7 +5343,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-29T07:21:07Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "neneutv",
   "src": "tag",
   "viewers": 3
@@ -5219,6 +5472,16 @@
   "src": "tag",
   "viewers": 40
  },
+ "1215676127": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "hirake_309",
+  "src": "tag",
+  "viewers": 1
+ },
  "1215821415": {
   "games": [
    "1867279146"
@@ -5290,6 +5553,26 @@
   "src": "tag",
   "viewers": 1
  },
+ "1217714595": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "aranha1920",
+  "src": "tag",
+  "viewers": 1
+ },
+ "1218454246": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "thzz_367",
+  "src": "tag",
+  "viewers": 1
+ },
  "121867866": {
   "games": [
    "1867279146"
@@ -5349,6 +5632,16 @@
   "name": "platkev",
   "src": "tag",
   "viewers": 6
+ },
+ "1222458080": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "isuckerzinho",
+  "src": "tag",
+  "viewers": 1
  },
  "1223190510": {
   "games": [
@@ -6042,6 +6335,13 @@
   "src": "tag",
   "viewers": 3
  },
+ "125027110": {
+  "lang": "?pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "casasplays",
+  "src": "titulo",
+  "viewers": 132
+ },
  "1251317028": {
   "games": [
    "1867279146"
@@ -6143,6 +6443,16 @@
   "lang": "pt",
   "last_seen": "2026-11-28T07:43:16Z",
   "name": "noobghoust616",
+  "src": "tag",
+  "viewers": 1
+ },
+ "1257942649": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "lucas_hurricane",
   "src": "tag",
   "viewers": 1
  },
@@ -6306,10 +6616,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-24T22:23:25Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "comboinfinito",
   "src": "tag",
-  "viewers": 8
+  "viewers": 11
  },
  "1266620411": {
   "games": [
@@ -6350,6 +6660,16 @@
   "name": "pedrobragamusic",
   "src": "tag",
   "viewers": 111
+ },
+ "126822144": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "fuzetw",
+  "src": "tag",
+  "viewers": 2
  },
  "126828107": {
   "games": [
@@ -7094,6 +7414,26 @@
   "src": "tag",
   "viewers": 1
  },
+ "1292024837": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "locuramaxima57",
+  "src": "tag",
+  "viewers": 1
+ },
+ "1292307723": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "darkmaskpro_oficial",
+  "src": "tag",
+  "viewers": 1
+ },
  "1292318578": {
   "games": [
    "1867279146"
@@ -7129,10 +7469,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-26T21:28:22Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "silenci0s4_",
   "src": "tag",
-  "viewers": 28
+  "viewers": 15
  },
  "1293036895": {
   "lang": "pt",
@@ -7521,6 +7861,16 @@
   "lang": "pt",
   "last_seen": "2026-11-28T07:43:16Z",
   "name": "pnh15",
+  "src": "tag",
+  "viewers": 1
+ },
+ "1302941450": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "oxentegamerr",
   "src": "tag",
   "viewers": 1
  },
@@ -8084,6 +8434,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "1322727530": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "powerguidoh_10",
+  "src": "tag",
+  "viewers": 1
+ },
  "1322734267": {
   "games": [
    "1867279146"
@@ -8251,10 +8611,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-30T08:11:33Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "zazabruxo",
   "src": "tag",
-  "viewers": 16
+  "viewers": 13
  },
  "1327648586": {
   "lang": "pt",
@@ -8305,7 +8665,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "wadewattss",
   "src": "tag",
   "viewers": 2
@@ -8422,10 +8782,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-19T20:31:35Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "zenitsuflows",
   "src": "tag",
-  "viewers": 13
+  "viewers": 6
  },
  "132982787": {
   "games": [
@@ -8515,6 +8875,16 @@
   "src": "tag",
   "viewers": 0
  },
+ "1335173798": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "pedro_wolf01",
+  "src": "tag",
+  "viewers": 0
+ },
  "1335388054": {
   "lang": "pt",
   "last_seen": "2026-11-17T07:52:20Z",
@@ -8552,6 +8922,16 @@
   "src": "tag",
   "viewers": 10
  },
+ "1336355003": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "bielxambrozio",
+  "src": "tag",
+  "viewers": 1
+ },
  "1336752127": {
   "games": [
    "1867279146"
@@ -8566,6 +8946,16 @@
   "lang": "pt",
   "last_seen": "2026-11-16T21:59:02Z",
   "name": "emerickkrp",
+  "src": "tag",
+  "viewers": 2
+ },
+ "1337429898": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "bisnesk7",
   "src": "tag",
   "viewers": 2
  },
@@ -8585,6 +8975,16 @@
   "name": "d1men0_",
   "src": "tag",
   "viewers": 2
+ },
+ "1339610699": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "nandaw00w",
+  "src": "tag",
+  "viewers": 1
  },
  "1339635097": {
   "games": [
@@ -8613,6 +9013,16 @@
   "lang": "pt",
   "last_seen": "2026-11-26T08:14:30Z",
   "name": "guidocod01",
+  "src": "tag",
+  "viewers": 1
+ },
+ "1340071875": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "rafa1789rafael",
   "src": "tag",
   "viewers": 1
  },
@@ -8985,6 +9395,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "1349168730": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "sephizplay",
+  "src": "tag",
+  "viewers": 1
+ },
  "1349402918": {
   "games": [
    "1867279146"
@@ -9072,6 +9492,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "1351092769": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "manobap7",
+  "src": "tag",
+  "viewers": 2
+ },
  "1351662878": {
   "games": [
    "1867279146"
@@ -9134,7 +9564,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T07:43:16Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "ichorm",
   "src": "tag",
   "viewers": 1
@@ -9218,7 +9648,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-24T09:50:14Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "ferrvn_",
   "src": "tag",
   "viewers": 0
@@ -9477,6 +9907,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "1363902362": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "enigmaticjoga",
+  "src": "tag",
+  "viewers": 4
+ },
  "1363904859": {
   "games": [
    "1867279146"
@@ -9679,7 +10119,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-25T08:27:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "eusoubigz",
   "src": "tag",
   "viewers": 1
@@ -10025,10 +10465,20 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-29T20:28:28Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "shadowbrx",
   "src": "tag",
-  "viewers": 5
+  "viewers": 13
+ },
+ "1381025990": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "tatatabatata",
+  "src": "tag",
+  "viewers": 14
  },
  "1381472105": {
   "lang": "pt",
@@ -10083,6 +10533,16 @@
   "name": "matiplay35",
   "src": "tag",
   "viewers": 4
+ },
+ "1383549069": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "ramonbf6",
+  "src": "tag",
+  "viewers": 0
  },
  "1384297087": {
   "games": [
@@ -10251,6 +10711,16 @@
   "name": "bondedotirex",
   "src": "tag",
   "viewers": 4
+ },
+ "1387497101": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "rodix_rd",
+  "src": "tag",
+  "viewers": 0
  },
  "1387636294": {
   "games": [
@@ -10703,6 +11173,16 @@
   "src": "tag",
   "viewers": 2
  },
+ "1400986584": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "sungavara",
+  "src": "tag",
+  "viewers": 15
+ },
  "1401488391": {
   "lang": "pt",
   "last_seen": "2026-11-15T18:49:35Z",
@@ -10811,6 +11291,26 @@
   "src": "tag",
   "viewers": 1
  },
+ "1405095429": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "sojogatinasdorick",
+  "src": "tag",
+  "viewers": 0
+ },
+ "1405095561": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "fuchsiayspid3r",
+  "src": "tag",
+  "viewers": 0
+ },
  "1405099482": {
   "games": [
    "1867279146"
@@ -10836,10 +11336,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "moreiragamerrr",
   "src": "tag",
-  "viewers": 11
+  "viewers": 6
  },
  "140570215": {
   "games": [
@@ -11026,6 +11526,13 @@
   "src": "tag",
   "viewers": 0
  },
+ "1410538201": {
+  "lang": "?pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "zonagame202",
+  "src": "titulo",
+  "viewers": 50
+ },
  "1410648758": {
   "games": [
    "1867279146"
@@ -11042,6 +11549,16 @@
   "name": "rd_nascp1",
   "src": "tag",
   "viewers": 2
+ },
+ "1411349726": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "udac011",
+  "src": "tag",
+  "viewers": 3
  },
  "141142861": {
   "games": [
@@ -11189,7 +11706,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "jaruco_",
   "src": "tag",
   "viewers": 1
@@ -11309,6 +11826,16 @@
   "lang": "pt",
   "last_seen": "2026-11-26T08:14:30Z",
   "name": "ydr4gonzz",
+  "src": "tag",
+  "viewers": 1
+ },
+ "1424126975": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "kgm_original",
   "src": "tag",
   "viewers": 1
  },
@@ -11673,10 +12200,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-27T21:13:44Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "laryssabitencourt",
   "src": "tag",
-  "viewers": 54
+  "viewers": 127
  },
  "143543507": {
   "games": [
@@ -11800,6 +12327,16 @@
   "src": "tag",
   "viewers": 2
  },
+ "1438440619": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "miguelzinn0012",
+  "src": "tag",
+  "viewers": 1
+ },
  "143849020": {
   "games": [
    "1867279146"
@@ -11847,6 +12384,16 @@
   "src": "tag",
   "viewers": 14
  },
+ "1439396610": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "32natiel",
+  "src": "tag",
+  "viewers": 1
+ },
  "143982822": {
   "games": [
    "1867279146"
@@ -11866,6 +12413,16 @@
   "name": "tropapsicopat012",
   "src": "tag",
   "viewers": 1
+ },
+ "144003614": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "joaomoita_",
+  "src": "tag",
+  "viewers": 2
  },
  "144015259": {
   "games": [
@@ -11916,10 +12473,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T19:58:17Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "peter_porky",
   "src": "tag",
-  "viewers": 3
+  "viewers": 2
  },
  "144120896": {
   "games": [
@@ -12129,6 +12686,16 @@
   "src": "tag",
   "viewers": 69
  },
+ "144528086": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "loppsz_",
+  "src": "tag",
+  "viewers": 3
+ },
  "144531622": {
   "lang": "pt",
   "last_seen": "2026-11-16T06:22:43Z",
@@ -12185,6 +12752,16 @@
   "name": "colosso",
   "src": "tag",
   "viewers": 71
+ },
+ "144718809": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "pedroyaginuma",
+  "src": "tag",
+  "viewers": 1
  },
  "144781660": {
   "games": [
@@ -12431,6 +13008,16 @@
   "src": "tag",
   "viewers": 9
  },
+ "1451748918": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "pvvsm",
+  "src": "tag",
+  "viewers": 2
+ },
  "1451783432": {
   "lang": "pt",
   "last_seen": "2026-11-15T06:25:01Z",
@@ -12642,6 +13229,16 @@
   "src": "tag",
   "viewers": 0
  },
+ "1457363349": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "trindadefpsx",
+  "src": "tag",
+  "viewers": 1
+ },
  "145773086": {
   "games": [
    "1867279146"
@@ -12776,6 +13373,16 @@
   "src": "tag",
   "viewers": 2
  },
+ "1461350821": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "twitchtrux",
+  "src": "tag",
+  "viewers": 1
+ },
  "146160207": {
   "games": [
    "1867279146"
@@ -12908,10 +13515,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T19:58:17Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "yenso7",
   "src": "tag",
-  "viewers": 224
+  "viewers": 427
  },
  "1464357066": {
   "games": [
@@ -12991,6 +13598,16 @@
   "lang": "pt",
   "last_seen": "2026-11-22T19:34:16Z",
   "name": "rikz_0",
+  "src": "tag",
+  "viewers": 2
+ },
+ "1466788519": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "herculesx11",
   "src": "tag",
   "viewers": 2
  },
@@ -13206,6 +13823,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "1474884827": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "paulotavares91",
+  "src": "tag",
+  "viewers": 1
+ },
  "1475006026": {
   "games": [
    "1867279146"
@@ -13238,7 +13865,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-26T21:28:22Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "lebongfps",
   "src": "tag",
   "viewers": 1
@@ -13438,6 +14065,16 @@
   "src": "tag",
   "viewers": 10
  },
+ "1482089180": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "luispereiraofficial",
+  "src": "tag",
+  "viewers": 2
+ },
  "148236501": {
   "games": [
    "1867279146"
@@ -13455,6 +14092,16 @@
   "lang": "pt",
   "last_seen": "2026-11-28T07:43:16Z",
   "name": "luc_fuentesz",
+  "src": "tag",
+  "viewers": 2
+ },
+ "1482958644": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "jogadoraraiz",
   "src": "tag",
   "viewers": 2
  },
@@ -13525,6 +14172,16 @@
   "name": "umiscaro",
   "src": "tag",
   "viewers": 92
+ },
+ "148487189": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "vinnieyodog",
+  "src": "tag",
+  "viewers": 1
  },
  "1484898464": {
   "lang": "pt",
@@ -13751,6 +14408,26 @@
   "src": "tag",
   "viewers": 77
  },
+ "1492521761": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "dasrlk888",
+  "src": "tag",
+  "viewers": 1
+ },
+ "149253727": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "walbersimoes",
+  "src": "tag",
+  "viewers": 0
+ },
  "149273302": {
   "games": [
    "1867279146"
@@ -13884,10 +14561,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "bosszonne",
   "src": "tag",
-  "viewers": 0
+  "viewers": 1
  },
  "1497685037": {
   "games": [
@@ -13925,6 +14602,16 @@
   "name": "0ngab",
   "src": "tag",
   "viewers": 5
+ },
+ "149840487": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "sayanac_",
+  "src": "tag",
+  "viewers": 2
  },
  "149858922": {
   "games": [
@@ -13978,10 +14665,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-20T20:10:56Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "nooxxy__",
   "src": "tag",
-  "viewers": 8
+  "viewers": 17
  },
  "1501505469": {
   "lang": "pt",
@@ -14026,6 +14713,16 @@
   "name": "kinderland",
   "src": "tag",
   "viewers": 0
+ },
+ "1502477470": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "boto_valorant",
+  "src": "tag",
+  "viewers": 1
  },
  "1502716657": {
   "games": [
@@ -14151,10 +14848,30 @@
   "src": "tag",
   "viewers": 3
  },
+ "150506592": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "cdj__",
+  "src": "tag",
+  "viewers": 1
+ },
  "1505075666": {
   "lang": "pt",
   "last_seen": "2026-11-17T07:52:20Z",
   "name": "maikizerra",
+  "src": "tag",
+  "viewers": 1
+ },
+ "150558348": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "maikervs",
   "src": "tag",
   "viewers": 1
  },
@@ -14305,6 +15022,16 @@
   "src": "tag",
   "viewers": 3
  },
+ "1508823804": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "furavidazz",
+  "src": "tag",
+  "viewers": 1
+ },
  "1508852886": {
   "lang": "pt",
   "last_seen": "2026-11-15T18:49:35Z",
@@ -14383,6 +15110,16 @@
   "src": "tag",
   "viewers": 17
  },
+ "1511312048": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "n0xvt",
+  "src": "tag",
+  "viewers": 2
+ },
  "1511325502": {
   "games": [
    "1867279146"
@@ -14448,6 +15185,16 @@
   "lang": "pt",
   "last_seen": "2026-11-15T18:49:35Z",
   "name": "wsc5566",
+  "src": "tag",
+  "viewers": 1
+ },
+ "1513583243": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "vitor20589",
   "src": "tag",
   "viewers": 1
  },
@@ -14522,6 +15269,16 @@
   "src": "tag",
   "viewers": 0
  },
+ "1514554615": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "felipeholandd",
+  "src": "tag",
+  "viewers": 1
+ },
  "1514744051": {
   "lang": "pt",
   "last_seen": "2026-11-14T17:58:46Z",
@@ -14551,10 +15308,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-29T20:28:28Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "nynpu",
   "src": "tag",
-  "viewers": 35
+  "viewers": 23
  },
  "1515154756": {
   "games": [
@@ -14565,6 +15322,26 @@
   "name": "draikzin07",
   "src": "tag",
   "viewers": 3
+ },
+ "1515222909": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "slechk01",
+  "src": "tag",
+  "viewers": 0
+ },
+ "1515707501": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "yudiplay01",
+  "src": "tag",
+  "viewers": 0
  },
  "1516267327": {
   "games": [
@@ -14731,6 +15508,16 @@
   "src": "tag",
   "viewers": 0
  },
+ "1517599691": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "hollowxin",
+  "src": "tag",
+  "viewers": 1
+ },
  "1517653785": {
   "games": [
    "1867279146"
@@ -14792,6 +15579,16 @@
   "src": "titulo",
   "viewers": 465
  },
+ "1518105432": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "socorrista_gamer",
+  "src": "tag",
+  "viewers": 1
+ },
  "151826963": {
   "games": [
    "1867279146"
@@ -14799,6 +15596,16 @@
   "lang": "pt",
   "last_seen": "2026-11-18T20:28:21Z",
   "name": "soumodesto",
+  "src": "tag",
+  "viewers": 3
+ },
+ "1518280387": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "m0reir4h_",
   "src": "tag",
   "viewers": 3
  },
@@ -14854,7 +15661,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-24T09:50:14Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "sty49",
   "src": "tag",
   "viewers": 1
@@ -15043,6 +15850,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "1523301432": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "frankeinstgaming",
+  "src": "tag",
+  "viewers": 1
+ },
  "1523362000": {
   "lang": "pt",
   "last_seen": "2026-11-15T06:25:01Z",
@@ -15226,10 +16043,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "p3ndriv1",
   "src": "tag",
-  "viewers": 18
+  "viewers": 1
  },
  "1525912032": {
   "games": [
@@ -15247,6 +16064,26 @@
   "name": "xxdocepecadoxx",
   "src": "tag",
   "viewers": 0
+ },
+ "1526286908": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "viiniucis",
+  "src": "tag",
+  "viewers": 0
+ },
+ "152632589": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "ogawa1",
+  "src": "tag",
+  "viewers": 2
  },
  "152641928": {
   "games": [
@@ -15275,6 +16112,16 @@
   "src": "tag",
   "viewers": 8
  },
+ "1526682114": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "carneiro_joga",
+  "src": "tag",
+  "viewers": 1
+ },
  "152668906": {
   "games": [
    "1867279146"
@@ -15300,10 +16147,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-01T01:56:33Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "opapaicareca",
   "src": "tag",
-  "viewers": 3
+  "viewers": 1
  },
  "152743963": {
   "games": [
@@ -15678,6 +16525,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "1533725803": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "vicecitycomlennon",
+  "src": "tag",
+  "viewers": 0
+ },
  "1533881257": {
   "games": [
    "1867279146"
@@ -15703,10 +16560,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-26T21:28:22Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "vellow_games",
   "src": "tag",
-  "viewers": 4
+  "viewers": 1
  },
  "1534209736": {
   "games": [
@@ -15765,6 +16622,16 @@
   "lang": "pt",
   "last_seen": "2026-11-26T08:14:30Z",
   "name": "mendoncaog",
+  "src": "tag",
+  "viewers": 1
+ },
+ "1535456996": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "ogeraldotv",
   "src": "tag",
   "viewers": 1
  },
@@ -15952,6 +16819,26 @@
   "name": "sanderson38",
   "src": "tag",
   "viewers": 5
+ },
+ "1538087731": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "biel_1113",
+  "src": "tag",
+  "viewers": 2
+ },
+ "1538288457": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "jennypoagamer",
+  "src": "tag",
+  "viewers": 1
  },
  "1538544172": {
   "games": [
@@ -16306,6 +17193,16 @@
   "src": "tag",
   "viewers": 72
  },
+ "1543654314": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "jkmgamess",
+  "src": "tag",
+  "viewers": 1
+ },
  "1543662077": {
   "games": [
    "1867279146"
@@ -16360,6 +17257,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "1545121817": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "pobremasnerd",
+  "src": "tag",
+  "viewers": 1
+ },
  "1545132268": {
   "games": [
    "1867279146"
@@ -16389,6 +17296,16 @@
   "name": "marlonmetin2",
   "src": "tag",
   "viewers": 2
+ },
+ "1545497434": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "mlk_sagaz18",
+  "src": "tag",
+  "viewers": 1
  },
  "154556597": {
   "games": [
@@ -16809,6 +17726,16 @@
   "src": "tag",
   "viewers": 2
  },
+ "1558040927": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "gustavodjesus",
+  "src": "tag",
+  "viewers": 1
+ },
  "1558341793": {
   "games": [
    "1867279146"
@@ -17055,6 +17982,16 @@
   "name": "dark_coringax",
   "src": "tag",
   "viewers": 6
+ },
+ "1565706849": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "nese1997",
+  "src": "tag",
+  "viewers": 1
  },
  "156595981": {
   "games": [
@@ -17575,6 +18512,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "1591801916": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "r7travaglia",
+  "src": "tag",
+  "viewers": 1
+ },
  "1591957071": {
   "games": [
    "1867279146"
@@ -17997,6 +18944,16 @@
   "src": "tag",
   "viewers": 2
  },
+ "160016498": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "heyfellipe",
+  "src": "tag",
+  "viewers": 1
+ },
  "1600769508": {
   "games": [
    "1867279146"
@@ -18074,6 +19031,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "160340514": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "ugabsss",
+  "src": "tag",
+  "viewers": 0
+ },
  "160346446": {
   "games": [
    "1867279146"
@@ -18103,6 +19070,16 @@
   "name": "olivernek",
   "src": "tag",
   "viewers": 2
+ },
+ "160441073": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "jamaltratei",
+  "src": "tag",
+  "viewers": 1
  },
  "1605399539": {
   "lang": "pt",
@@ -18367,6 +19344,16 @@
   "src": "tag",
   "viewers": 2
  },
+ "1608533474": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "tot_gtavl",
+  "src": "tag",
+  "viewers": 0
+ },
  "1608564311": {
   "lang": "pt",
   "last_seen": "2026-11-15T18:49:35Z",
@@ -18613,6 +19600,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "1609362493": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "maxsu44",
+  "src": "tag",
+  "viewers": 1
+ },
  "1609442066": {
   "games": [
    "1867279146"
@@ -18733,6 +19730,16 @@
   "name": "liphe69",
   "src": "tag",
   "viewers": 1
+ },
+ "1609622209": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "db2fddsg",
+  "src": "tag",
+  "viewers": 0
  },
  "1609634880": {
   "games": [
@@ -18967,6 +19974,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "1610052122": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "trixx_angels",
+  "src": "tag",
+  "viewers": 0
+ },
  "1610059455": {
   "lang": "pt",
   "last_seen": "2026-11-17T07:52:20Z",
@@ -18979,10 +19996,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T07:43:16Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "galiindojean",
   "src": "tag",
-  "viewers": 2
+  "viewers": 1
  },
  "1610103430": {
   "games": [
@@ -18991,6 +20008,16 @@
   "lang": "pt",
   "last_seen": "2026-11-25T08:27:38Z",
   "name": "livinhogp",
+  "src": "tag",
+  "viewers": 1
+ },
+ "1610132821": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "emillyvice",
   "src": "tag",
   "viewers": 1
  },
@@ -19037,6 +20064,16 @@
   "name": "jotapeziiiinho",
   "src": "tag",
   "viewers": 2
+ },
+ "1610224734": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "farinha_gg",
+  "src": "tag",
+  "viewers": 0
  },
  "1610233762": {
   "lang": "pt",
@@ -19295,6 +20332,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "1610594870": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "duddsbrgta",
+  "src": "tag",
+  "viewers": 1
+ },
  "1610594972": {
   "games": [
    "1867279146"
@@ -19314,6 +20361,16 @@
   "name": "bartmoss6",
   "src": "tag",
   "viewers": 5
+ },
+ "1610607719": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "calangoplay00",
+  "src": "tag",
+  "viewers": 1
  },
  "1610632163": {
   "games": [
@@ -19480,10 +20537,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "jogar_gta_vi",
   "src": "tag",
-  "viewers": 1
+  "viewers": 0
  },
  "1611145776": {
   "lang": "pt",
@@ -19636,10 +20693,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "vinizeiragames",
   "src": "tag",
-  "viewers": 1
+  "viewers": 0
  },
  "1611670731": {
   "games": [
@@ -19766,7 +20823,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-23T07:31:21Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "tsmonteiro00",
   "src": "tag",
   "viewers": 1
@@ -19950,6 +21007,16 @@
   "name": "noxviper01",
   "src": "tag",
   "viewers": 2
+ },
+ "1613929274": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "0osic",
+  "src": "tag",
+  "viewers": 0
  },
  "1614105034": {
   "games": [
@@ -20154,10 +21221,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-29T20:28:28Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "juliramos",
   "src": "tag",
-  "viewers": 42
+  "viewers": 86
  },
  "162830975": {
   "games": [
@@ -20619,6 +21686,16 @@
   "src": "tag",
   "viewers": 3
  },
+ "165512532": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "blackwill88",
+  "src": "tag",
+  "viewers": 2
+ },
  "165519798": {
   "games": [
    "1867279146"
@@ -20796,6 +21873,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "167899418": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "eusquazo",
+  "src": "tag",
+  "viewers": 0
+ },
  "168028308": {
   "games": [
    "1867279146"
@@ -20895,6 +21982,16 @@
   "name": "brenojordan",
   "src": "tag",
   "viewers": 66
+ },
+ "168540112": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "mviniciussrr",
+  "src": "tag",
+  "viewers": 1
  },
  "168561458": {
   "games": [
@@ -21045,10 +22142,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "kennyngton",
   "src": "tag",
-  "viewers": 2
+  "viewers": 1
  },
  "169795607": {
   "games": [
@@ -21247,6 +22344,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "171097107": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "vanessargamerbrasil",
+  "src": "tag",
+  "viewers": 27
+ },
  "171105920": {
   "games": [
    "1867279146"
@@ -21376,10 +22483,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-29T07:21:07Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "periclaumsuado",
   "src": "tag",
-  "viewers": 1
+  "viewers": 4
  },
  "172181824": {
   "games": [
@@ -21583,10 +22690,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-29T20:28:28Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "jureg_69",
   "src": "tag",
-  "viewers": 33
+  "viewers": 10
  },
  "173445057": {
   "games": [
@@ -21613,10 +22720,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-26T21:28:22Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "drgamerdi",
   "src": "tag",
-  "viewers": 3
+  "viewers": 1
  },
  "173583635": {
   "games": [
@@ -21680,10 +22787,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-29T20:28:28Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "crazyn78",
   "src": "tag",
-  "viewers": 48
+  "viewers": 18
  },
  "174027369": {
   "games": [
@@ -21700,10 +22807,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-01T01:56:33Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "dehnzy",
   "src": "tag",
-  "viewers": 4
+  "viewers": 2
  },
  "174137109": {
   "lang": "pt",
@@ -21959,20 +23066,20 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T07:43:16Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "munkest",
   "src": "tag",
-  "viewers": 1
+  "viewers": 0
  },
  "176499655": {
   "games": [
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-29T20:28:28Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "tiozao_tv",
   "src": "tag",
-  "viewers": 8
+  "viewers": 15
  },
  "176535684": {
   "games": [
@@ -22003,6 +23110,16 @@
   "name": "miuraoff",
   "src": "tag",
   "viewers": 6
+ },
+ "176922603": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "nyk_380",
+  "src": "tag",
+  "viewers": 0
  },
  "177070484": {
   "games": [
@@ -22363,10 +23480,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "fabiano_viaboni",
   "src": "tag",
-  "viewers": 3
+  "viewers": 2
  },
  "180159878": {
   "lang": "pt",
@@ -22517,10 +23634,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "gaules",
   "src": "tag",
-  "viewers": 328
+  "viewers": 393
  },
  "181313609": {
   "games": [
@@ -22557,7 +23674,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T07:43:16Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "renybleni",
   "src": "tag",
   "viewers": 1
@@ -22611,6 +23728,16 @@
   "name": "ireeez1",
   "src": "tag",
   "viewers": 5
+ },
+ "181922796": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "loremf",
+  "src": "tag",
+  "viewers": 0
  },
  "182017449": {
   "lang": "pt",
@@ -23207,6 +24334,16 @@
   "src": "tag",
   "viewers": 4
  },
+ "186220180": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "xgood_ws",
+  "src": "tag",
+  "viewers": 3
+ },
  "186290877": {
   "games": [
    "1867279146"
@@ -23376,6 +24513,16 @@
   "name": "iggorrrr",
   "src": "tag",
   "viewers": 2
+ },
+ "187314592": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "janmartan",
+  "src": "tag",
+  "viewers": 1
  },
  "187341777": {
   "games": [
@@ -23607,6 +24754,16 @@
   "src": "tag",
   "viewers": 3
  },
+ "188619718": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "fasttycs",
+  "src": "tag",
+  "viewers": 1
+ },
  "188702198": {
   "games": [
    "1867279146"
@@ -23673,6 +24830,12 @@
   "name": "zkaldas",
   "src": "tag",
   "viewers": 5
+ },
+ "189401752": {
+  "lang": "outro",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "RickyFri3s",
+  "src": "audio"
  },
  "189452024": {
   "games": [
@@ -23754,6 +24917,16 @@
   "lang": "pt",
   "last_seen": "2026-11-23T07:31:21Z",
   "name": "assassinunited11",
+  "src": "tag",
+  "viewers": 1
+ },
+ "189788362": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "pipotks",
   "src": "tag",
   "viewers": 1
  },
@@ -24034,10 +25207,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-29T20:28:28Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "catpaladin",
   "src": "tag",
-  "viewers": 2
+  "viewers": 1
  },
  "191505754": {
   "games": [
@@ -24084,7 +25257,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-29T20:28:28Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "andersonmellofps",
   "src": "tag",
   "viewers": 2
@@ -24094,7 +25267,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-30T08:11:33Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "yvldasilva",
   "src": "tag",
   "viewers": 1
@@ -24144,10 +25317,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-18T07:23:34Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "omoto_boy",
   "src": "tag",
-  "viewers": 3
+  "viewers": 2
  },
  "192284561": {
   "games": [
@@ -24441,10 +25614,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T19:58:17Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "notlera_",
   "src": "tag",
-  "viewers": 16
+  "viewers": 9
  },
  "194587735": {
   "lang": "pt",
@@ -24659,10 +25832,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-30T08:11:33Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "guguiiq",
   "src": "tag",
-  "viewers": 0
+  "viewers": 1
  },
  "196178660": {
   "games": [
@@ -24748,6 +25921,16 @@
   "lang": "pt",
   "last_seen": "2026-11-25T08:27:38Z",
   "name": "celoglock7k",
+  "src": "tag",
+  "viewers": 1
+ },
+ "196509734": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "lmarchiori",
   "src": "tag",
   "viewers": 1
  },
@@ -25205,6 +26388,16 @@
   "src": "tag",
   "viewers": 4
  },
+ "202721677": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "nayott_tv",
+  "src": "tag",
+  "viewers": 1
+ },
  "202729618": {
   "games": [
    "1867279146"
@@ -25290,7 +26483,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "kutzner16_",
   "src": "tag",
   "viewers": 1
@@ -25401,10 +26594,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T19:58:17Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "illuminati_gameplay",
   "src": "tag",
-  "viewers": 2
+  "viewers": 3
  },
  "204686566": {
   "games": [
@@ -25445,6 +26638,16 @@
   "name": "medeirosrphl",
   "src": "tag",
   "viewers": 1
+ },
+ "205007461": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "cat4r1n4",
+  "src": "tag",
+  "viewers": 6
  },
  "205165589": {
   "games": [
@@ -25672,7 +26875,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-30T08:11:33Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "magrezadellas",
   "src": "tag",
   "viewers": 0
@@ -25809,10 +27012,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-22T19:34:16Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "galatiina",
   "src": "tag",
-  "viewers": 80
+  "viewers": 52
  },
  "209842383": {
   "lang": "pt",
@@ -25977,6 +27180,16 @@
   "name": "comportamentalmente",
   "src": "tag",
   "viewers": 1
+ },
+ "212763919": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "diogolteixeira",
+  "src": "tag",
+  "viewers": 3
  },
  "212825369": {
   "games": [
@@ -26171,6 +27384,16 @@
   "name": "tio_tino",
   "src": "tag",
   "viewers": 27
+ },
+ "216011415": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "zakarialabyad",
+  "src": "tag",
+  "viewers": 7
  },
  "216476052": {
   "games": [
@@ -26639,10 +27862,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-23T07:31:21Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "vinnyktz",
   "src": "tag",
-  "viewers": 1
+  "viewers": 0
  },
  "224847653": {
   "games": [
@@ -26673,6 +27896,16 @@
   "name": "iblass_",
   "src": "tag",
   "viewers": 9
+ },
+ "225134051": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "squilonah",
+  "src": "tag",
+  "viewers": 4
  },
  "225256896": {
   "lang": "pt",
@@ -26833,6 +28066,16 @@
   "lang": "pt",
   "last_seen": "2026-11-17T19:52:45Z",
   "name": "lipinhu",
+  "src": "tag",
+  "viewers": 1
+ },
+ "227192807": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "plainintegral18",
   "src": "tag",
   "viewers": 1
  },
@@ -27077,6 +28320,16 @@
   "src": "tag",
   "viewers": 39
  },
+ "229313756": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "davikingbr",
+  "src": "tag",
+  "viewers": 1
+ },
  "229434740": {
   "games": [
    "1867279146"
@@ -27117,6 +28370,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "230149437": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "bertinoso",
+  "src": "tag",
+  "viewers": 3
+ },
  "230163139": {
   "games": [
    "1867279146"
@@ -27136,6 +28399,16 @@
   "name": "mikelllv",
   "src": "tag",
   "viewers": 4
+ },
+ "230410568": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "elgabrie7",
+  "src": "tag",
+  "viewers": 0
  },
  "230665438": {
   "games": [
@@ -27443,10 +28716,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T19:58:17Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "lul1z",
   "src": "tag",
-  "viewers": 28
+  "viewers": 17
  },
  "233188362": {
   "games": [
@@ -27517,6 +28790,16 @@
   "name": "cacauziinha_",
   "src": "tag",
   "viewers": 9
+ },
+ "233627677": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "ranvus",
+  "src": "tag",
+  "viewers": 2
  },
  "233871939": {
   "games": [
@@ -28131,6 +29414,26 @@
   "src": "titulo",
   "viewers": 1
  },
+ "242690247": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "ojulikis",
+  "src": "tag",
+  "viewers": 4
+ },
+ "242700598": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "eboyxeroso",
+  "src": "tag",
+  "viewers": 1
+ },
  "242789543": {
   "games": [
    "1867279146"
@@ -28235,6 +29538,16 @@
   "src": "tag",
   "viewers": 0
  },
+ "244681949": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "kevinfariaaas",
+  "src": "tag",
+  "viewers": 1
+ },
  "244724790": {
   "games": [
    "1867279146"
@@ -28244,6 +29557,16 @@
   "name": "mandspo",
   "src": "tag",
   "viewers": 4
+ },
+ "244746601": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "bendivere1",
+  "src": "tag",
+  "viewers": 2
  },
  "244780084": {
   "games": [
@@ -28468,6 +29791,16 @@
   "lang": "pt",
   "last_seen": "2026-11-22T06:42:18Z",
   "name": "bieel_s",
+  "src": "tag",
+  "viewers": 1
+ },
+ "246923449": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "restrolho",
   "src": "tag",
   "viewers": 1
  },
@@ -28854,6 +30187,16 @@
   "src": "tag",
   "viewers": 3
  },
+ "252049433": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "yuribr124",
+  "src": "tag",
+  "viewers": 2
+ },
  "252443655": {
   "lang": "pt",
   "last_seen": "2026-11-15T18:49:35Z",
@@ -28890,6 +30233,16 @@
   "name": "kallunii",
   "src": "tag",
   "viewers": 6
+ },
+ "253163601": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "nadson660",
+  "src": "tag",
+  "viewers": 3
  },
  "253505988": {
   "games": [
@@ -29135,10 +30488,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-27T21:13:44Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "yyravena",
   "src": "tag",
-  "viewers": 21
+  "viewers": 15
  },
  "256833741": {
   "games": [
@@ -29155,10 +30508,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-29T20:28:28Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "dani8125",
   "src": "tag",
-  "viewers": 24
+  "viewers": 12
  },
  "257207262": {
   "games": [
@@ -29595,6 +30948,16 @@
   "src": "tag",
   "viewers": 8
  },
+ "266955025": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "lcmarthinsfps",
+  "src": "tag",
+  "viewers": 1
+ },
  "267164585": {
   "lang": "pt",
   "last_seen": "2026-11-14T17:58:46Z",
@@ -29751,10 +31114,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-27T08:23:12Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "amaru021",
   "src": "tag",
-  "viewers": 99
+  "viewers": 50
  },
  "268985311": {
   "games": [
@@ -29766,6 +31129,16 @@
   "src": "tag",
   "viewers": 6
  },
+ "269083045": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "brooonooow",
+  "src": "tag",
+  "viewers": 20
+ },
  "269115449": {
   "games": [
    "1867279146"
@@ -29775,6 +31148,16 @@
   "name": "reicarioca",
   "src": "tag",
   "viewers": 7
+ },
+ "269474513": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "rod_gameplaymg_",
+  "src": "tag",
+  "viewers": 1
  },
  "269491636": {
   "games": [
@@ -30004,6 +31387,16 @@
   "src": "tag",
   "viewers": 3
  },
+ "272468763": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "luizbon",
+  "src": "tag",
+  "viewers": 0
+ },
  "272581876": {
   "games": [
    "1867279146"
@@ -30134,6 +31527,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "274038746": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "flagimm",
+  "src": "tag",
+  "viewers": 2
+ },
  "274071177": {
   "games": [
    "1867279146"
@@ -30210,6 +31613,16 @@
   "name": "italovieira77",
   "src": "tag",
   "viewers": 2
+ },
+ "274958310": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "derutasama",
+  "src": "tag",
+  "viewers": 0
  },
  "27499602": {
   "games": [
@@ -30687,6 +32100,13 @@
   "src": "tag",
   "viewers": 4
  },
+ "29774989": {
+  "lang": "?pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "mrsetokami",
+  "src": "titulo",
+  "viewers": 95
+ },
  "29868230": {
   "games": [
    "1867279146"
@@ -30773,10 +32193,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-24T09:50:14Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "impakt",
   "src": "tag",
-  "viewers": 611
+  "viewers": 595
  },
  "31289086": {
   "lang": "outro",
@@ -30877,10 +32297,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "ricfazeres",
   "src": "tag",
-  "viewers": 1187
+  "viewers": 1273
  },
  "32408697": {
   "games": [
@@ -30927,10 +32347,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "anarqui4",
   "src": "tag",
-  "viewers": 21
+  "viewers": 19
  },
  "35110344": {
   "games": [
@@ -31138,6 +32558,26 @@
   "name": "falamarkao",
   "src": "tag",
   "viewers": 6
+ },
+ "37267049": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "tiaguinhogm",
+  "src": "tag",
+  "viewers": 4
+ },
+ "37336389": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "boj9",
+  "src": "tag",
+  "viewers": 146
  },
  "37354431": {
   "games": [
@@ -31798,6 +33238,16 @@
   "src": "tag",
   "viewers": 17
  },
+ "402630161": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "teteia",
+  "src": "tag",
+  "viewers": 248
+ },
  "402909827": {
   "games": [
    "1867279146"
@@ -31805,6 +33255,16 @@
   "lang": "pt",
   "last_seen": "2026-11-27T08:23:12Z",
   "name": "matias200br",
+  "src": "tag",
+  "viewers": 1
+ },
+ "403148143": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "shumildee",
   "src": "tag",
   "viewers": 1
  },
@@ -31857,6 +33317,16 @@
   "name": "starlamygirl",
   "src": "tag",
   "viewers": 59
+ },
+ "403891064": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "4rthu4_m4n83l100",
+  "src": "tag",
+  "viewers": 1
  },
  "403927662": {
   "games": [
@@ -32239,10 +33709,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T19:58:17Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "cavaco",
   "src": "tag",
-  "viewers": 197
+  "viewers": 175
  },
  "407967900": {
   "lang": "pt",
@@ -32266,10 +33736,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-27T21:13:44Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "bloquinhotv",
   "src": "tag",
-  "viewers": 239
+  "viewers": 99
  },
  "408202344": {
   "games": [
@@ -32371,6 +33841,26 @@
   "src": "tag",
   "viewers": 2
  },
+ "409069308": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "fedaylion",
+  "src": "tag",
+  "viewers": 2
+ },
+ "409414795": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "hjunior70_",
+  "src": "tag",
+  "viewers": 2
+ },
  "409521757": {
   "games": [
    "1867279146"
@@ -32451,6 +33941,16 @@
   "src": "tag",
   "viewers": 1207
  },
+ "410348356": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "filipefischer",
+  "src": "tag",
+  "viewers": 1
+ },
  "410427629": {
   "games": [
    "1867279146"
@@ -32513,7 +34013,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "jemiltonn",
   "src": "tag",
   "viewers": 1
@@ -32736,6 +34236,16 @@
   "src": "tag",
   "viewers": 2
  },
+ "412829811": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "iluminus_force",
+  "src": "tag",
+  "viewers": 1
+ },
  "412929022": {
   "games": [
    "1867279146"
@@ -32862,6 +34372,16 @@
   "name": "kalaharifps",
   "src": "tag",
   "viewers": 1
+ },
+ "414498575": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "nill_monkey",
+  "src": "tag",
+  "viewers": 0
  },
  "414644941": {
   "lang": "pt",
@@ -33051,15 +34571,25 @@
   "src": "tag",
   "viewers": 2
  },
+ "417048338": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "koringaklr",
+  "src": "tag",
+  "viewers": 2
+ },
  "41705478": {
   "games": [
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "mrbaugusto",
   "src": "tag",
-  "viewers": 29
+  "viewers": 27
  },
  "417246422": {
   "games": [
@@ -33390,15 +34920,25 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-24T22:23:25Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "gabihblackiss",
   "src": "tag",
-  "viewers": 7
+  "viewers": 5
  },
  "421253776": {
   "lang": "pt",
   "last_seen": "2026-11-16T21:59:02Z",
   "name": "nina32gamer",
+  "src": "tag",
+  "viewers": 1
+ },
+ "42132685": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "stolt1v9",
   "src": "tag",
   "viewers": 1
  },
@@ -33752,6 +35292,16 @@
   "src": "tag",
   "viewers": 15
  },
+ "425113333": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "patinskas",
+  "src": "tag",
+  "viewers": 1
+ },
  "425147591": {
   "lang": "pt",
   "last_seen": "2026-11-15T18:49:35Z",
@@ -34063,12 +35613,32 @@
   "src": "tag",
   "viewers": 67
  },
+ "428086348": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "nattypacheco10",
+  "src": "tag",
+  "viewers": 1
+ },
  "42814514": {
   "lang": "?pt",
   "last_seen": "2026-11-21T19:11:47Z",
   "name": "coolifegame",
   "src": "titulo",
   "viewers": 2670
+ },
+ "428170043": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "balaogamer02",
+  "src": "tag",
+  "viewers": 1
  },
  "428482665": {
   "games": [
@@ -34115,10 +35685,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-22T19:34:16Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "thediizzk",
   "src": "tag",
-  "viewers": 6
+  "viewers": 4
  },
  "428698315": {
   "games": [
@@ -34416,7 +35986,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-27T21:13:44Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "rasta_plays",
   "src": "tag",
   "viewers": 3
@@ -34628,6 +36198,16 @@
   "lang": "pt",
   "last_seen": "2026-11-30T08:11:33Z",
   "name": "projuangames",
+  "src": "tag",
+  "viewers": 1
+ },
+ "434105467": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "penguingamerpg50",
   "src": "tag",
   "viewers": 1
  },
@@ -34959,6 +36539,16 @@
   "src": "tag",
   "viewers": 2
  },
+ "43769527": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "ybern",
+  "src": "tag",
+  "viewers": 0
+ },
  "437826781": {
   "games": [
    "1867279146"
@@ -34988,6 +36578,16 @@
   "name": "ovelhera",
   "src": "tag",
   "viewers": 321
+ },
+ "438662303": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "bassos96",
+  "src": "tag",
+  "viewers": 1
  },
  "43883803": {
   "games": [
@@ -35205,7 +36805,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-25T08:27:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "trzxluquinhas",
   "src": "tag",
   "viewers": 1
@@ -35322,10 +36922,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-25T21:39:12Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "eaedrizzy",
   "src": "tag",
-  "viewers": 29
+  "viewers": 34
  },
  "442773473": {
   "games": [
@@ -35459,7 +37059,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-22T19:34:16Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "0fusa",
   "src": "tag",
   "viewers": 9
@@ -35640,11 +37240,14 @@
   "viewers": 29
  },
  "446788708": {
+  "games": [
+   "1867279146"
+  ],
   "lang": "pt",
-  "last_seen": "2026-11-14T17:58:46Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "gihpilotto",
   "src": "tag",
-  "viewers": 42
+  "viewers": 40
  },
  "44679519": {
   "games": [
@@ -35861,6 +37464,16 @@
   "name": "evil4sio",
   "src": "tag",
   "viewers": 2
+ },
+ "448745934": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "topgummaverick",
+  "src": "tag",
+  "viewers": 1
  },
  "448793612": {
   "games": [
@@ -36147,6 +37760,16 @@
   "name": "kauan1m",
   "src": "tag",
   "viewers": 1
+ },
+ "452217354": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "rockzerabr",
+  "src": "tag",
+  "viewers": 2
  },
  "452369298": {
   "games": [
@@ -36534,10 +38157,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-18T07:23:34Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "oukiefer",
   "src": "tag",
-  "viewers": 1
+  "viewers": 2
  },
  "457133166": {
   "games": [
@@ -36568,6 +38191,16 @@
   "name": "quinnyrp",
   "src": "tag",
   "viewers": 155
+ },
+ "45740638": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "caracamann",
+  "src": "tag",
+  "viewers": 2
  },
  "458207347": {
   "games": [
@@ -36990,6 +38623,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "463908915": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "l04dpl4y",
+  "src": "tag",
+  "viewers": 1
+ },
  "464077735": {
   "games": [
    "1867279146"
@@ -37075,20 +38718,20 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-22T06:42:18Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "sgamesttv",
   "src": "tag",
-  "viewers": 3
+  "viewers": 1
  },
  "464557054": {
   "games": [
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-25T21:39:12Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "fenetick",
   "src": "tag",
-  "viewers": 3
+  "viewers": 1
  },
  "464599933": {
   "lang": "pt",
@@ -37410,10 +39053,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "gh0stzerafps",
   "src": "tag",
-  "viewers": 2
+  "viewers": 1
  },
  "46677649": {
   "games": [
@@ -38162,6 +39805,16 @@
   "src": "tag",
   "viewers": 112
  },
+ "473690521": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "is_yeezus",
+  "src": "tag",
+  "viewers": 3
+ },
  "473777665": {
   "games": [
    "1867279146"
@@ -38267,6 +39920,16 @@
   "name": "twinvlrr",
   "src": "tag",
   "viewers": 5
+ },
+ "47478399": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "boblino",
+  "src": "tag",
+  "viewers": 2
  },
  "47480625": {
   "games": [
@@ -38398,10 +40061,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-27T08:23:12Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "vermenado",
   "src": "tag",
-  "viewers": 17
+  "viewers": 13
  },
  "476153699": {
   "games": [
@@ -38670,6 +40333,16 @@
   "src": "tag",
   "viewers": 2
  },
+ "478077217": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "sink_19",
+  "src": "tag",
+  "viewers": 1
+ },
  "478317121": {
   "lang": "pt",
   "last_seen": "2026-11-15T18:49:35Z",
@@ -38729,10 +40402,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T19:58:17Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "jackpecini",
   "src": "tag",
-  "viewers": 2
+  "viewers": 0
  },
  "478847671": {
   "games": [
@@ -38819,10 +40492,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-24T22:23:25Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "leoveio",
   "src": "tag",
-  "viewers": 49
+  "viewers": 45
  },
  "479362609": {
   "lang": "pt",
@@ -38830,6 +40503,16 @@
   "name": "otaldo_mask",
   "src": "tag",
   "viewers": 6
+ },
+ "479365577": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "solrac_44",
+  "src": "tag",
+  "viewers": 1
  },
  "479528695": {
   "games": [
@@ -38970,10 +40653,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T19:58:17Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "storlive",
   "src": "tag",
-  "viewers": 84
+  "viewers": 73
  },
  "481343304": {
   "games": [
@@ -39090,10 +40773,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "tsubasa085",
   "src": "tag",
-  "viewers": 0
+  "viewers": 1
  },
  "482639067": {
   "games": [
@@ -39503,6 +41186,16 @@
   "src": "tag",
   "viewers": 10
  },
+ "485496389": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "tarkofeles",
+  "src": "tag",
+  "viewers": 1
+ },
  "48563227": {
   "games": [
    "1867279146"
@@ -39735,6 +41428,16 @@
   "src": "tag",
   "viewers": 73
  },
+ "487927094": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "salvador2601a",
+  "src": "tag",
+  "viewers": 1
+ },
  "488023771": {
   "games": [
    "1867279146"
@@ -39940,6 +41643,16 @@
   "src": "tag",
   "viewers": 4
  },
+ "489989949": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "castro_b2",
+  "src": "tag",
+  "viewers": 1
+ },
  "490101538": {
   "lang": "pt",
   "last_seen": "2026-11-16T21:59:02Z",
@@ -40061,6 +41774,16 @@
   "name": "omatador22gameplays",
   "src": "tag",
   "viewers": 6
+ },
+ "491115296": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "noyesto",
+  "src": "tag",
+  "viewers": 1
  },
  "491122545": {
   "games": [
@@ -40296,6 +42019,16 @@
   "name": "kiing_akuma",
   "src": "tag",
   "viewers": 3
+ },
+ "493428168": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "natanvraal",
+  "src": "tag",
+  "viewers": 2
  },
  "493531586": {
   "games": [
@@ -40629,6 +42362,16 @@
   "src": "tag",
   "viewers": 3
  },
+ "496459289": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "solumttv",
+  "src": "tag",
+  "viewers": 14
+ },
  "496576559": {
   "games": [
    "21779"
@@ -40678,7 +42421,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "t0rmen70r",
   "src": "tag",
   "viewers": 1
@@ -40712,6 +42455,16 @@
   "name": "dkscarfe777",
   "src": "tag",
   "viewers": 2
+ },
+ "497135955": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "mon4rkaa",
+  "src": "tag",
+  "viewers": 1
  },
  "497466068": {
   "games": [
@@ -40911,6 +42664,16 @@
   "src": "tag",
   "viewers": 2
  },
+ "499742880": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "vittocorleonepm",
+  "src": "tag",
+  "viewers": 1
+ },
  "499922750": {
   "games": [
    "1867279146"
@@ -41000,6 +42763,16 @@
   "name": "xongeek",
   "src": "tag",
   "viewers": 4
+ },
+ "501153058": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "patorocoh",
+  "src": "tag",
+  "viewers": 1
  },
  "501219485": {
   "games": [
@@ -41103,6 +42876,16 @@
   "lang": "pt",
   "last_seen": "2026-11-23T07:31:21Z",
   "name": "mandrakeecs",
+  "src": "tag",
+  "viewers": 1
+ },
+ "502446748": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "1danielfps",
   "src": "tag",
   "viewers": 1
  },
@@ -41212,6 +42995,16 @@
   "name": "kmkzlive",
   "src": "tag",
   "viewers": 3
+ },
+ "503449584": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "leongame9",
+  "src": "tag",
+  "viewers": 1
  },
  "503461433": {
   "games": [
@@ -41502,10 +43295,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T19:58:17Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "bonecao",
   "src": "tag",
-  "viewers": 18
+  "viewers": 25
  },
  "507108376": {
   "games": [
@@ -42017,6 +43810,16 @@
   "src": "tag",
   "viewers": 36
  },
+ "511586197": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "diasjean",
+  "src": "tag",
+  "viewers": 1
+ },
  "511633418": {
   "games": [
    "1867279146"
@@ -42032,10 +43835,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-27T21:13:44Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "thomasalexyt",
   "src": "tag",
-  "viewers": 7
+  "viewers": 6
  },
  "51183968": {
   "games": [
@@ -42217,6 +44020,16 @@
   "src": "audio",
   "viewers": 730
  },
+ "513338432": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "fumaca_xp",
+  "src": "tag",
+  "viewers": 1
+ },
  "513671808": {
   "lang": "pt",
   "last_seen": "2026-11-16T06:22:43Z",
@@ -42365,6 +44178,16 @@
   "src": "tag",
   "viewers": 5
  },
+ "515321697": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "c2ase",
+  "src": "tag",
+  "viewers": 1
+ },
  "515370151": {
   "games": [
    "1867279146"
@@ -42473,6 +44296,16 @@
   "src": "tag",
   "viewers": 5
  },
+ "516124934": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "ohavaiiano",
+  "src": "tag",
+  "viewers": 1
+ },
  "516150551": {
   "games": [
    "1867279146"
@@ -42512,6 +44345,16 @@
   "name": "jogajogador",
   "src": "tag",
   "viewers": 2
+ },
+ "516471148": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "luisilvaa",
+  "src": "tag",
+  "viewers": 3
  },
  "516475572": {
   "games": [
@@ -42553,12 +44396,32 @@
   "src": "tag",
   "viewers": 9
  },
+ "516738060": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "christopher_boav",
+  "src": "tag",
+  "viewers": 1
+ },
  "516788445": {
   "lang": "pt",
   "last_seen": "2026-11-14T17:58:46Z",
   "name": "freibjj",
   "src": "tag",
   "viewers": 2
+ },
+ "516794208": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "filipswalita",
+  "src": "tag",
+  "viewers": 1
  },
  "51679780": {
   "games": [
@@ -42826,6 +44689,16 @@
   "name": "ratoborrachudo",
   "src": "tag",
   "viewers": 106
+ },
+ "518933326": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "linguinizeira",
+  "src": "tag",
+  "viewers": 1
  },
  "518941897": {
   "games": [
@@ -43286,6 +45159,16 @@
   "src": "tag",
   "viewers": 2
  },
+ "52357780": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "godmasao",
+  "src": "tag",
+  "viewers": 1
+ },
  "523701365": {
   "games": [
    "1867279146"
@@ -43389,6 +45272,16 @@
   "name": "lelecogameplay",
   "src": "tag",
   "viewers": 2
+ },
+ "525119566": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "gabriellmartins96",
+  "src": "tag",
+  "viewers": 0
  },
  "525148608": {
   "lang": "pt",
@@ -43542,10 +45435,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "thedarkness",
   "src": "tag",
-  "viewers": 322
+  "viewers": 392
  },
  "526171282": {
   "games": [
@@ -43661,6 +45554,16 @@
   "src": "tag",
   "viewers": 27
  },
+ "526721454": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "dhs_games",
+  "src": "tag",
+  "viewers": 1
+ },
  "526749930": {
   "games": [
    "1867279146"
@@ -43743,7 +45646,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "pirukinha100",
   "src": "tag",
   "viewers": 1
@@ -43763,10 +45666,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-29T20:28:28Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "maricotafer",
   "src": "tag",
-  "viewers": 73
+  "viewers": 47
  },
  "527387469": {
   "games": [
@@ -43802,6 +45705,16 @@
   "lang": "pt",
   "last_seen": "2026-11-18T07:23:34Z",
   "name": "lebronplays1",
+  "src": "tag",
+  "viewers": 1
+ },
+ "52766708": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "ooomkooo",
   "src": "tag",
   "viewers": 1
  },
@@ -43854,6 +45767,16 @@
   "name": "linky194",
   "src": "tag",
   "viewers": 0
+ },
+ "527999448": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "lilboy_br",
+  "src": "tag",
+  "viewers": 1
  },
  "528075556": {
   "games": [
@@ -44109,6 +46032,16 @@
   "src": "tag",
   "viewers": 7
  },
+ "529456075": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "guipatv",
+  "src": "tag",
+  "viewers": 1
+ },
  "529816497": {
   "games": [
    "1867279146"
@@ -44203,6 +46136,16 @@
   "src": "tag",
   "viewers": 7
  },
+ "530763497": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "superdjian",
+  "src": "tag",
+  "viewers": 1
+ },
  "530849119": {
   "games": [
    "1867279146"
@@ -44239,6 +46182,16 @@
   "name": "pitoxx7",
   "src": "tag",
   "viewers": 3
+ },
+ "531508483": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "kevoi_carvalho",
+  "src": "tag",
+  "viewers": 1
  },
  "531520469": {
   "games": [
@@ -44490,6 +46443,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "53336326": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "diegovisc",
+  "src": "tag",
+  "viewers": 1
+ },
  "533488851": {
   "games": [
    "1867279146"
@@ -44554,6 +46517,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "534364493": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "tony_socanu_gameplay",
+  "src": "tag",
+  "viewers": 2
+ },
  "534440524": {
   "games": [
    "1867279146"
@@ -44563,6 +46536,16 @@
   "name": "ocjackson97",
   "src": "tag",
   "viewers": 12
+ },
+ "535006756": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "rzintv123_",
+  "src": "tag",
+  "viewers": 1
  },
  "535128174": {
   "games": [
@@ -44978,6 +46961,16 @@
   "src": "tag",
   "viewers": 11
  },
+ "538719254": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "pr07xxy",
+  "src": "tag",
+  "viewers": 1
+ },
  "538748729": {
   "games": [
    "1867279146"
@@ -45014,6 +47007,16 @@
   "name": "zkingmathz",
   "src": "tag",
   "viewers": 2
+ },
+ "539087275": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "blackkpulse",
+  "src": "tag",
+  "viewers": 1
  },
  "539144603": {
   "games": [
@@ -45096,6 +47099,16 @@
   "lang": "pt",
   "last_seen": "2026-11-25T21:39:12Z",
   "name": "oxeiasmimofc",
+  "src": "tag",
+  "viewers": 3
+ },
+ "53982884": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "zfacadas_",
   "src": "tag",
   "viewers": 3
  },
@@ -45214,10 +47227,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T19:58:17Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "theusxzy9",
   "src": "tag",
-  "viewers": 8
+  "viewers": 5
  },
  "541183308": {
   "games": [
@@ -45352,6 +47365,16 @@
   "src": "tag",
   "viewers": 7
  },
+ "542857897": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "saraterci",
+  "src": "tag",
+  "viewers": 2
+ },
  "542876336": {
   "lang": "pt",
   "last_seen": "2026-11-16T21:59:02Z",
@@ -45391,10 +47414,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-22T19:34:16Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "ti0regis",
   "src": "tag",
-  "viewers": 10
+  "viewers": 4
  },
  "543056395": {
   "games": [
@@ -46201,11 +48224,14 @@
   "viewers": 4
  },
  "550697293": {
+  "games": [
+   "1867279146"
+  ],
   "lang": "pt",
-  "last_seen": "2026-11-15T18:49:35Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "mikedixavaspt",
   "src": "tag",
-  "viewers": 2
+  "viewers": 1
  },
  "550765786": {
   "games": [
@@ -46244,6 +48270,16 @@
   "lang": "pt",
   "last_seen": "2026-11-29T07:21:07Z",
   "name": "akapedroxx",
+  "src": "tag",
+  "viewers": 1
+ },
+ "551092079": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "allma67",
   "src": "tag",
   "viewers": 1
  },
@@ -46417,10 +48453,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "fazio_barba",
   "src": "tag",
-  "viewers": 0
+  "viewers": 1
  },
  "55253665": {
   "games": [
@@ -46536,6 +48572,16 @@
   "src": "tag",
   "viewers": 2
  },
+ "553332552": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "brian011atbsp",
+  "src": "tag",
+  "viewers": 0
+ },
  "553506072": {
   "games": [
    "21779"
@@ -46595,6 +48641,16 @@
   "name": "lombardi_zyzz",
   "src": "tag",
   "viewers": 1
+ },
+ "554044338": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "thewadeblend",
+  "src": "tag",
+  "viewers": 2
  },
  "554185705": {
   "games": [
@@ -46676,6 +48732,16 @@
   "name": "90elocofm",
   "src": "tag",
   "viewers": 1
+ },
+ "554684648": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "lcsousa23",
+  "src": "tag",
+  "viewers": 0
  },
  "55486448": {
   "games": [
@@ -47126,6 +49192,16 @@
   "src": "tag",
   "viewers": 2
  },
+ "557915348": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "vds_leoo",
+  "src": "tag",
+  "viewers": 1
+ },
  "557970708": {
   "games": [
    "1867279146"
@@ -47270,6 +49346,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "559246642": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "srlopesb",
+  "src": "tag",
+  "viewers": 1
+ },
  "559485729": {
   "games": [
    "1867279146"
@@ -47327,6 +49413,16 @@
   "lang": "pt",
   "last_seen": "2026-11-23T07:31:21Z",
   "name": "gui_schneider1",
+  "src": "tag",
+  "viewers": 1
+ },
+ "560079749": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "tiojoaoyt",
   "src": "tag",
   "viewers": 1
  },
@@ -47622,6 +49718,16 @@
   "src": "tag",
   "viewers": 2
  },
+ "56295823": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "edisologaming",
+  "src": "tag",
+  "viewers": 1
+ },
  "563065740": {
   "games": [
    "1867279146"
@@ -47691,10 +49797,20 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-29T20:28:28Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "kout_dan",
   "src": "tag",
-  "viewers": 3
+  "viewers": 1
+ },
+ "563782104": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "dividi88",
+  "src": "tag",
+  "viewers": 1
  },
  "563793584": {
   "lang": "pt",
@@ -47738,10 +49854,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "nikend_ice",
   "src": "tag",
-  "viewers": 3
+  "viewers": 2
  },
  "564302532": {
   "lang": "outro",
@@ -47775,6 +49891,16 @@
   "name": "delo_pirataum",
   "src": "tag",
   "viewers": 4
+ },
+ "564639423": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "gustavo_maia",
+  "src": "tag",
+  "viewers": 1
  },
  "56476593": {
   "games": [
@@ -47842,6 +49968,16 @@
   "name": "manooghost",
   "src": "tag",
   "viewers": 4
+ },
+ "565670194": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "margosogamestv",
+  "src": "tag",
+  "viewers": 1
  },
  "565808352": {
   "games": [
@@ -48069,10 +50205,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-24T09:50:14Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "dg_game77",
   "src": "tag",
-  "viewers": 1
+  "viewers": 0
  },
  "569157807": {
   "lang": "pt",
@@ -48163,10 +50299,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-01T01:56:33Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "letmobilet",
   "src": "tag",
-  "viewers": 9
+  "viewers": 20
  },
  "570586803": {
   "games": [
@@ -48469,10 +50605,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-29T07:21:07Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "thegod_dk",
   "src": "tag",
-  "viewers": 3
+  "viewers": 1
  },
  "574942077": {
   "games": [
@@ -48699,6 +50835,16 @@
   "src": "tag",
   "viewers": 8
  },
+ "577085430": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "super_gti",
+  "src": "tag",
+  "viewers": 1
+ },
  "577123694": {
   "lang": "pt",
   "last_seen": "2026-11-14T17:58:46Z",
@@ -48778,10 +50924,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-18T20:28:21Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "tvgnobrega",
   "src": "tag",
-  "viewers": 8
+  "viewers": 44
  },
  "577935788": {
   "games": [
@@ -48886,7 +51032,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T07:43:16Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "joopedroxd",
   "src": "tag",
   "viewers": 1
@@ -49474,7 +51620,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "moelsz",
   "src": "tag",
   "viewers": 0
@@ -49505,6 +51651,16 @@
   "name": "kikinho76",
   "src": "tag",
   "viewers": 90
+ },
+ "58637795": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "shanzito",
+  "src": "tag",
+  "viewers": 3
  },
  "58671252": {
   "lang": "pt",
@@ -49644,6 +51800,16 @@
   "lang": "pt",
   "last_seen": "2026-11-21T07:01:01Z",
   "name": "nfc_gamer02",
+  "src": "tag",
+  "viewers": 2
+ },
+ "588499064": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "pedromsousa2",
   "src": "tag",
   "viewers": 2
  },
@@ -49830,10 +51996,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-01T01:56:33Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "iamlandplay",
   "src": "tag",
-  "viewers": 3
+  "viewers": 2
  },
  "590940540": {
   "games": [
@@ -50072,7 +52238,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-23T07:31:21Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "jhack_sam_",
   "src": "tag",
   "viewers": 1
@@ -50096,6 +52262,16 @@
   "name": "lucascharmoso",
   "src": "tag",
   "viewers": 252
+ },
+ "593498044": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "gustaggsz",
+  "src": "tag",
+  "viewers": 1
  },
  "593558641": {
   "games": [
@@ -50203,6 +52379,16 @@
   "name": "zazahaibara",
   "src": "tag",
   "viewers": 29
+ },
+ "594777372": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "odyin",
+  "src": "tag",
+  "viewers": 0
  },
  "594780818": {
   "games": [
@@ -50348,6 +52534,16 @@
   "src": "tag",
   "viewers": 8
  },
+ "597716779": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "terekotiko_viin",
+  "src": "tag",
+  "viewers": 1
+ },
  "597812575": {
   "lang": "pt",
   "last_seen": "2026-11-15T18:49:35Z",
@@ -50460,7 +52656,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "rathuzinhu",
   "src": "tag",
   "viewers": 1
@@ -50618,6 +52814,16 @@
   "name": "helenferreti",
   "src": "tag",
   "viewers": 4
+ },
+ "600533337": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "eomarombeiro",
+  "src": "tag",
+  "viewers": 1
  },
  "600666707": {
   "lang": "pt",
@@ -50779,6 +52985,16 @@
   "name": "antonio_faixa",
   "src": "tag",
   "viewers": 1
+ },
+ "602578950": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "xblackhulk07",
+  "src": "tag",
+  "viewers": 2
  },
  "602590752": {
   "lang": "pt",
@@ -51229,10 +53445,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "eudemarchii",
   "src": "tag",
-  "viewers": 1
+  "viewers": 0
  },
  "610125559": {
   "games": [
@@ -51804,6 +54020,16 @@
   "src": "tag",
   "viewers": 357
  },
+ "618425719": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "brandon_br06",
+  "src": "tag",
+  "viewers": 0
+ },
  "618490838": {
   "games": [
    "1867279146"
@@ -52086,6 +54312,16 @@
   "src": "tag",
   "viewers": 39
  },
+ "623127191": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "lucassilvaez",
+  "src": "tag",
+  "viewers": 1
+ },
  "623173740": {
   "lang": "pt",
   "last_seen": "2026-11-15T18:49:35Z",
@@ -52341,6 +54577,16 @@
   "src": "tag",
   "viewers": 10
  },
+ "630104269": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "gamble_rj",
+  "src": "tag",
+  "viewers": 1
+ },
  "630490678": {
   "games": [
    "1867279146"
@@ -52368,6 +54614,26 @@
   "lang": "pt",
   "last_seen": "2026-11-20T07:13:43Z",
   "name": "fifasmatico",
+  "src": "tag",
+  "viewers": 1
+ },
+ "630740499": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "loirinhaconfusa",
+  "src": "tag",
+  "viewers": 3
+ },
+ "63099055": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "renwayxd",
   "src": "tag",
   "viewers": 1
  },
@@ -52407,6 +54673,16 @@
   "name": "odrexfps",
   "src": "tag",
   "viewers": 1
+ },
+ "632018252": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "caiobuscape",
+  "src": "tag",
+  "viewers": 5
  },
  "632141339": {
   "games": [
@@ -52864,6 +55140,16 @@
   "src": "tag",
   "viewers": 110
  },
+ "639204750": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "nightzeraaaa",
+  "src": "tag",
+  "viewers": 1
+ },
  "639234544": {
   "games": [
    "21779"
@@ -52874,6 +55160,16 @@
   "src": "tag",
   "viewers": 11
  },
+ "639330463": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "noopallysson",
+  "src": "tag",
+  "viewers": 1
+ },
  "639409961": {
   "games": [
    "1867279146"
@@ -52883,6 +55179,16 @@
   "name": "twryu7",
   "src": "tag",
   "viewers": 2
+ },
+ "639536800": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "marcossam14",
+  "src": "tag",
+  "viewers": 1
  },
  "63978989": {
   "games": [
@@ -53010,10 +55316,20 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-25T08:27:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "izibrasilbiz",
   "src": "tag",
-  "viewers": 2
+  "viewers": 1
+ },
+ "641513853": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "raptorerex",
+  "src": "tag",
+  "viewers": 1
  },
  "641521115": {
   "lang": "pt",
@@ -53159,6 +55475,16 @@
   "src": "tag",
   "viewers": 316
  },
+ "643960862": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "murilo_caetano93",
+  "src": "tag",
+  "viewers": 0
+ },
  "644022527": {
   "games": [
    "21779"
@@ -53226,6 +55552,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "644915938": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "jv_farias8",
+  "src": "tag",
+  "viewers": 1
+ },
  "645041745": {
   "games": [
    "1867279146"
@@ -53273,6 +55609,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "645576302": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "gabrovskii",
+  "src": "tag",
+  "viewers": 1
+ },
  "645606438": {
   "games": [
    "1867279146"
@@ -53309,6 +55655,16 @@
   "name": "cuidass",
   "src": "tag",
   "viewers": 4
+ },
+ "64607003": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "gongas_machado",
+  "src": "tag",
+  "viewers": 1
  },
  "646318440": {
   "games": [
@@ -53376,6 +55732,16 @@
   "name": "annypichu",
   "src": "tag",
   "viewers": 45
+ },
+ "647382879": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "cach0p0_2000",
+  "src": "tag",
+  "viewers": 1
  },
  "648011494": {
   "games": [
@@ -53566,7 +55932,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-25T08:27:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "b1lly1976",
   "src": "tag",
   "viewers": 1
@@ -53717,6 +56083,16 @@
   "src": "tag",
   "viewers": 18
  },
+ "655647131": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "tvmantem",
+  "src": "tag",
+  "viewers": 1
+ },
  "655763172": {
   "games": [
    "1867279146"
@@ -53782,11 +56158,14 @@
   "viewers": 2
  },
  "656518217": {
+  "games": [
+   "1867279146"
+  ],
   "lang": "pt",
-  "last_seen": "2026-11-15T18:49:35Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "danzucatv",
   "src": "tag",
-  "viewers": 18
+  "viewers": 7
  },
  "656577767": {
   "lang": "pt",
@@ -53814,6 +56193,16 @@
   "name": "renato_diogo",
   "src": "tag",
   "viewers": 31
+ },
+ "657393233": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "play_no_foco",
+  "src": "tag",
+  "viewers": 1
  },
  "657460606": {
   "games": [
@@ -53889,6 +56278,16 @@
   "lang": "pt",
   "last_seen": "2026-11-30T08:11:33Z",
   "name": "kaiotoled0",
+  "src": "tag",
+  "viewers": 1
+ },
+ "659031388": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "dariuzito",
   "src": "tag",
   "viewers": 1
  },
@@ -54218,6 +56617,16 @@
   "src": "tag",
   "viewers": 4
  },
+ "664063242": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "livesdopl",
+  "src": "tag",
+  "viewers": 1
+ },
  "664150333": {
   "games": [
    "1867279146"
@@ -54233,7 +56642,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "juniorgamess981",
   "src": "tag",
   "viewers": 1
@@ -54254,6 +56663,13 @@
   "name": "allansantx",
   "src": "tag",
   "viewers": 0
+ },
+ "664824331": {
+  "lang": "?pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "lillythechilly",
+  "src": "titulo",
+  "viewers": 246
  },
  "664935346": {
   "games": [
@@ -54583,6 +56999,16 @@
   "src": "tag",
   "viewers": 3
  },
+ "669189195": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "tavarex02",
+  "src": "tag",
+  "viewers": 1
+ },
  "669298123": {
   "games": [
    "1867279146"
@@ -54649,6 +57075,16 @@
   "name": "mayamelina",
   "src": "tag",
   "viewers": 5
+ },
+ "66989080": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "van_dorme",
+  "src": "tag",
+  "viewers": 1
  },
  "670008428": {
   "games": [
@@ -54749,7 +57185,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "tabiam",
   "src": "tag",
   "viewers": 1
@@ -55138,10 +57574,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-25T21:39:12Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "patife",
   "src": "tag",
-  "viewers": 98
+  "viewers": 137
  },
  "677854918": {
   "games": [
@@ -55247,6 +57683,16 @@
   "src": "tag",
   "viewers": 2
  },
+ "679426827": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "tileduan",
+  "src": "tag",
+  "viewers": 2
+ },
  "679552362": {
   "games": [
    "1867279146"
@@ -55287,6 +57733,16 @@
   "src": "tag",
   "viewers": 12
  },
+ "68022311": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "eli_xinu",
+  "src": "tag",
+  "viewers": 0
+ },
  "680532445": {
   "games": [
    "1867279146"
@@ -55320,6 +57776,16 @@
   "name": "kingpooltv",
   "src": "titulo",
   "viewers": 0
+ },
+ "681019284": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "veioegaga",
+  "src": "tag",
+  "viewers": 1
  },
  "68116858": {
   "games": [
@@ -55491,6 +57957,16 @@
   "name": "gabsferrera",
   "src": "tag",
   "viewers": 3
+ },
+ "684682632": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "joaozanao07",
+  "src": "tag",
+  "viewers": 1
  },
  "685016726": {
   "games": [
@@ -55834,6 +58310,16 @@
   "src": "tag",
   "viewers": 5
  },
+ "689577738": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "cricchiogames",
+  "src": "tag",
+  "viewers": 1
+ },
  "689649765": {
   "games": [
    "1867279146"
@@ -55876,10 +58362,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-27T21:13:44Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "jottavaovivo",
   "src": "tag",
-  "viewers": 10
+  "viewers": 7
  },
  "690242700": {
   "games": [
@@ -55917,6 +58403,16 @@
   "name": "pavaozinho_",
   "src": "tag",
   "viewers": 14
+ },
+ "690701323": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "coringa_play_oficial",
+  "src": "tag",
+  "viewers": 1
  },
  "690893945": {
   "lang": "pt",
@@ -56321,6 +58817,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "697942894": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "sampodre",
+  "src": "tag",
+  "viewers": 2
+ },
  "698404401": {
   "games": [
    "1867279146"
@@ -56358,6 +58864,16 @@
   "lang": "pt",
   "last_seen": "2026-11-20T07:13:43Z",
   "name": "omodeii1",
+  "src": "tag",
+  "viewers": 3
+ },
+ "698888541": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "prodigy93_pt",
   "src": "tag",
   "viewers": 3
  },
@@ -56630,6 +59146,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "703217463": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "pjotalivez",
+  "src": "tag",
+  "viewers": 1
+ },
  "703481576": {
   "games": [
    "1867279146"
@@ -56779,10 +59305,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-21T19:11:47Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "sabunetes",
   "src": "tag",
-  "viewers": 34
+  "viewers": 15
  },
  "705950250": {
   "lang": "pt",
@@ -56960,10 +59486,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-01T01:56:33Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "jermanmota",
   "src": "tag",
-  "viewers": 3
+  "viewers": 2
  },
  "709341999": {
   "games": [
@@ -57244,15 +59770,25 @@
   "src": "tag",
   "viewers": 3
  },
+ "713424856": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "amadruguinha",
+  "src": "tag",
+  "viewers": 4
+ },
  "713665715": {
   "games": [
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T19:58:17Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "mais1canalsemespectadores",
   "src": "tag",
-  "viewers": 3
+  "viewers": 2
  },
  "71368430": {
   "games": [
@@ -57360,7 +59896,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T19:58:17Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "os_prototipos",
   "src": "tag",
   "viewers": 4
@@ -57468,10 +60004,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "dihnas",
   "src": "tag",
-  "viewers": 1
+  "viewers": 3
  },
  "718594489": {
   "games": [
@@ -57548,7 +60084,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "guiwrx",
   "src": "tag",
   "viewers": 1
@@ -57568,10 +60104,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-01T01:56:33Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "rafaruivarp",
   "src": "tag",
-  "viewers": 2
+  "viewers": 4
  },
  "721320571": {
   "lang": "pt",
@@ -57710,10 +60246,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-30T08:11:33Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "livesdotk",
   "src": "tag",
-  "viewers": 2
+  "viewers": 1
  },
  "723755938": {
   "games": [
@@ -57740,10 +60276,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "cammytuga",
   "src": "tag",
-  "viewers": 16
+  "viewers": 5
  },
  "723959051": {
   "games": [
@@ -57871,7 +60407,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-29T07:21:07Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "toddymilk",
   "src": "tag",
   "viewers": 1
@@ -57915,10 +60451,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "ryker_joker",
   "src": "tag",
-  "viewers": 0
+  "viewers": 1
  },
  "72733233": {
   "games": [
@@ -58168,6 +60704,16 @@
   "src": "tag",
   "viewers": 2
  },
+ "730651348": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "pedrosupremo1988",
+  "src": "tag",
+  "viewers": 1
+ },
  "730765494": {
   "games": [
    "1867279146"
@@ -58231,6 +60777,26 @@
   "name": "1fnds",
   "src": "tag",
   "viewers": 1
+ },
+ "732126912": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "nerdfitnez",
+  "src": "tag",
+  "viewers": 1
+ },
+ "732229799": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "oliveira__m",
+  "src": "tag",
+  "viewers": 3
  },
  "732260638": {
   "lang": "pt",
@@ -58374,6 +60940,16 @@
   "src": "tag",
   "viewers": 3
  },
+ "735772490": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "marllborogamer",
+  "src": "tag",
+  "viewers": 4
+ },
  "735916014": {
   "games": [
    "1867279146"
@@ -58388,6 +60964,16 @@
   "lang": "pt",
   "last_seen": "2026-11-16T21:59:02Z",
   "name": "ricardoataidedf",
+  "src": "tag",
+  "viewers": 1
+ },
+ "735935926": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "paulojeh010416",
   "src": "tag",
   "viewers": 1
  },
@@ -58610,10 +61196,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-21T19:11:47Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "fnzyn_",
   "src": "tag",
-  "viewers": 18
+  "viewers": 24
  },
  "741258223": {
   "games": [
@@ -58666,6 +61252,16 @@
   "src": "tag",
   "viewers": 0
  },
+ "742333556": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "ghosth_950",
+  "src": "tag",
+  "viewers": 2
+ },
  "742355993": {
   "lang": "pt",
   "last_seen": "2026-11-16T21:59:02Z",
@@ -58695,10 +61291,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-26T21:28:22Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "ryshd",
   "src": "tag",
-  "viewers": 1
+  "viewers": 0
  },
  "742658390": {
   "games": [
@@ -58857,6 +61453,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "747883038": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "vini_sati",
+  "src": "tag",
+  "viewers": 2
+ },
  "748224792": {
   "lang": "pt",
   "last_seen": "2026-11-16T21:59:02Z",
@@ -58916,10 +61522,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-27T21:13:44Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "west__star",
   "src": "tag",
-  "viewers": 19
+  "viewers": 20
  },
  "750097640": {
   "lang": "pt",
@@ -59084,10 +61690,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-21T07:01:01Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "phemartins92",
   "src": "tag",
-  "viewers": 2
+  "viewers": 1
  },
  "75307538": {
   "lang": "pt",
@@ -59125,6 +61731,16 @@
   "name": "vazplayys",
   "src": "tag",
   "viewers": 4
+ },
+ "754193800": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "wallacebone00",
+  "src": "tag",
+  "viewers": 1
  },
  "75433861": {
   "games": [
@@ -59497,10 +62113,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "butecodomineiro",
   "src": "tag",
-  "viewers": 7
+  "viewers": 8
  },
  "762580266": {
   "games": [
@@ -59558,6 +62174,16 @@
   "name": "machadogameroficial",
   "src": "tag",
   "viewers": 11
+ },
+ "764097469": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "asusbrasiltv",
+  "src": "tag",
+  "viewers": 6
  },
  "76413107": {
   "lang": "pt",
@@ -59795,10 +62421,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-01T01:56:33Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "juniorlima_rp",
   "src": "tag",
-  "viewers": 4
+  "viewers": 3
  },
  "77027284": {
   "games": [
@@ -60329,10 +62955,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-25T21:39:12Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "fanequinhaaa",
   "src": "tag",
-  "viewers": 5
+  "viewers": 1
  },
  "779015450": {
   "games": [
@@ -60517,10 +63143,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-26T21:28:22Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "dexzim",
   "src": "tag",
-  "viewers": 5
+  "viewers": 2
  },
  "783176932": {
   "games": [
@@ -60882,12 +63508,22 @@
   "src": "audio",
   "viewers": 94
  },
+ "790715977": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "oyurijoga",
+  "src": "tag",
+  "viewers": 1
+ },
  "790950118": {
   "games": [
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "adelllima",
   "src": "tag",
   "viewers": 1
@@ -61035,10 +63671,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "emitezinfps",
   "src": "tag",
-  "viewers": 138
+  "viewers": 135
  },
  "794031559": {
   "games": [
@@ -61253,6 +63889,16 @@
   "src": "tag",
   "viewers": 6
  },
+ "797534894": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "iniimigo",
+  "src": "tag",
+  "viewers": 1
+ },
  "797650504": {
   "games": [
    "1867279146"
@@ -61394,6 +64040,16 @@
   "name": "4bdala",
   "src": "tag",
   "viewers": 0
+ },
+ "80002575": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "paradysept",
+  "src": "tag",
+  "viewers": 3
  },
  "80030292": {
   "games": [
@@ -61556,6 +64212,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "803580047": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "lkzftn",
+  "src": "tag",
+  "viewers": 1
+ },
  "80359336": {
   "games": [
    "1867279146"
@@ -61565,6 +64231,16 @@
   "name": "morfsales",
   "src": "tag",
   "viewers": 2
+ },
+ "803930760": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "miojincomfeijao",
+  "src": "tag",
+  "viewers": 1
  },
  "804020885": {
   "games": [
@@ -61732,6 +64408,16 @@
   "lang": "pt",
   "last_seen": "2026-11-14T09:55:19Z",
   "name": "dalisoneduardo",
+  "src": "tag",
+  "viewers": 1
+ },
+ "806883089": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "alexandrezsbr",
   "src": "tag",
   "viewers": 1
  },
@@ -62008,6 +64694,16 @@
   "src": "tag",
   "viewers": 3
  },
+ "811120713": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "pedromartins_br",
+  "src": "tag",
+  "viewers": 2
+ },
  "811195502": {
   "games": [
    "1867279146"
@@ -62184,10 +64880,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "moncha_gamer",
   "src": "tag",
-  "viewers": 1
+  "viewers": 2
  },
  "814040178": {
   "games": [
@@ -62420,10 +65116,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-22T19:34:16Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "magoverdee",
   "src": "tag",
-  "viewers": 6
+  "viewers": 2
  },
  "816921295": {
   "games": [
@@ -62434,6 +65130,16 @@
   "name": "zanellaofc",
   "src": "tag",
   "viewers": 42
+ },
+ "817048382": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "olavosako",
+  "src": "tag",
+  "viewers": 2
  },
  "817430603": {
   "games": [
@@ -62561,10 +65267,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-26T08:14:30Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "vooidzera",
   "src": "tag",
-  "viewers": 5
+  "viewers": 1
  },
  "81937668": {
   "games": [
@@ -62711,6 +65417,16 @@
   "lang": "pt",
   "last_seen": "2026-11-30T08:11:33Z",
   "name": "caiocintra10",
+  "src": "tag",
+  "viewers": 1
+ },
+ "821178773": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "henderson9348",
   "src": "tag",
   "viewers": 1
  },
@@ -64182,6 +66898,12 @@
   "src": "tag",
   "viewers": 1
  },
+ "85652487": {
+  "lang": "outro",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "MenosTrece",
+  "src": "audio"
+ },
  "856628102": {
   "games": [
    "1867279146"
@@ -64360,6 +67082,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "863370211": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "marleykillz3",
+  "src": "tag",
+  "viewers": 1
+ },
  "863595285": {
   "games": [
    "1867279146"
@@ -64379,6 +67111,26 @@
   "name": "lczaadha",
   "src": "tag",
   "viewers": 21
+ },
+ "864074949": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "nerdserrano",
+  "src": "tag",
+  "viewers": 0
+ },
+ "864280018": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "godizila5728",
+  "src": "tag",
+  "viewers": 3
  },
  "864281621": {
   "games": [
@@ -64591,6 +67343,26 @@
   "src": "tag",
   "viewers": 2
  },
+ "869357984": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "eclipsetotalgamer",
+  "src": "tag",
+  "viewers": 0
+ },
+ "869514954": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "naldo_mk19",
+  "src": "tag",
+  "viewers": 1
+ },
  "869699456": {
   "games": [
    "1867279146"
@@ -64790,6 +67562,16 @@
   "src": "tag",
   "viewers": 3
  },
+ "874141366": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "rafazacaa",
+  "src": "tag",
+  "viewers": 3
+ },
  "874166244": {
   "lang": "pt",
   "last_seen": "2026-11-16T06:22:43Z",
@@ -64888,6 +67670,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "876583899": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "brenno_nunes2",
+  "src": "tag",
+  "viewers": 2
+ },
  "876634163": {
   "games": [
    "1867279146"
@@ -64895,6 +67687,16 @@
   "lang": "pt",
   "last_seen": "2026-11-28T07:43:16Z",
   "name": "six8hs",
+  "src": "tag",
+  "viewers": 1
+ },
+ "877348677": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "ogakeee",
   "src": "tag",
   "viewers": 1
  },
@@ -64969,6 +67771,16 @@
   "src": "tag",
   "viewers": 3
  },
+ "879465456": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "davimcqueen15",
+  "src": "tag",
+  "viewers": 0
+ },
  "879588499": {
   "games": [
    "1867279146"
@@ -64995,6 +67807,16 @@
   "name": "raphatauri",
   "src": "tag",
   "viewers": 2
+ },
+ "880166457": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "kkchaparral",
+  "src": "tag",
+  "viewers": 1
  },
  "880389278": {
   "games": [
@@ -65117,6 +67939,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "883159073": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "quasenada16",
+  "src": "tag",
+  "viewers": 1
+ },
  "883159606": {
   "lang": "pt",
   "last_seen": "2026-11-15T06:25:01Z",
@@ -65166,10 +67998,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-23T07:31:21Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "thabata_luscente",
   "src": "tag",
-  "viewers": 2
+  "viewers": 1
  },
  "884133450": {
   "games": [
@@ -65239,6 +68071,16 @@
   "lang": "pt",
   "last_seen": "2026-11-16T21:59:02Z",
   "name": "kendryp1",
+  "src": "tag",
+  "viewers": 1
+ },
+ "885411008": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "jhonimeneses",
   "src": "tag",
   "viewers": 1
  },
@@ -65506,10 +68348,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-29T20:28:28Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "ratinharp",
   "src": "tag",
-  "viewers": 11
+  "viewers": 13
  },
  "891608829": {
   "games": [
@@ -65975,10 +68817,20 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-22T19:34:16Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "tokadosurikate",
   "src": "tag",
-  "viewers": 5
+  "viewers": 2
+ },
+ "905714125": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "thrashteus",
+  "src": "tag",
+  "viewers": 0
  },
  "90576631": {
   "games": [
@@ -65999,6 +68851,16 @@
   "name": "biel__90",
   "src": "tag",
   "viewers": 3
+ },
+ "906501103": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "sd4rt3ss",
+  "src": "tag",
+  "viewers": 0
  },
  "906596187": {
   "lang": "pt",
@@ -66182,6 +69044,16 @@
   "src": "tag",
   "viewers": 3
  },
+ "912966160": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "arthurbento14",
+  "src": "tag",
+  "viewers": 1
+ },
  "91305417": {
   "games": [
    "1867279146"
@@ -66302,6 +69174,16 @@
   "name": "filipenaplay",
   "src": "tag",
   "viewers": 0
+ },
+ "917007895": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "pedroco3561",
+  "src": "tag",
+  "viewers": 2
  },
  "917326650": {
   "games": [
@@ -66444,6 +69326,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "921001194": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "yagokbca09",
+  "src": "tag",
+  "viewers": 1
+ },
  "92103194": {
   "games": [
    "21779"
@@ -66549,6 +69441,16 @@
   "src": "tag",
   "viewers": 46
  },
+ "92284725": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "blackfrostleshichzer",
+  "src": "tag",
+  "viewers": 2
+ },
  "922998701": {
   "games": [
    "1867279146"
@@ -66601,7 +69503,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-12-02T10:48:38Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "larese_br",
   "src": "tag",
   "viewers": 1
@@ -66788,10 +69690,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-27T21:13:44Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "zargoongames",
   "src": "tag",
-  "viewers": 3
+  "viewers": 2
  },
  "930623345": {
   "games": [
@@ -66920,6 +69822,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "933323502": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "dbs184656",
+  "src": "tag",
+  "viewers": 1
+ },
  "93339229": {
   "games": [
    "1867279146"
@@ -66960,6 +69872,16 @@
   "name": "roisapink",
   "src": "tag",
   "viewers": 60
+ },
+ "935012233": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "davidsamorim_",
+  "src": "tag",
+  "viewers": 0
  },
  "935049097": {
   "games": [
@@ -67085,6 +70007,16 @@
   "name": "japafpsz",
   "src": "tag",
   "viewers": 2
+ },
+ "937329625": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "alexandre4kfull",
+  "src": "tag",
+  "viewers": 0
  },
  "93736612": {
   "games": [
@@ -67325,6 +70257,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "942020153": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "zerokills07",
+  "src": "tag",
+  "viewers": 1
+ },
  "942780791": {
   "games": [
    "1867279146"
@@ -67350,10 +70292,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T19:58:17Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "itsdianabarros",
   "src": "tag",
-  "viewers": 20
+  "viewers": 8
  },
  "94316110": {
   "games": [
@@ -67395,6 +70337,16 @@
   "src": "tag",
   "viewers": 48
  },
+ "945094681": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "arthurziin01_",
+  "src": "tag",
+  "viewers": 1
+ },
  "945420966": {
   "lang": "pt",
   "last_seen": "2026-11-15T18:49:35Z",
@@ -67411,6 +70363,16 @@
   "name": "patrickfb23",
   "src": "tag",
   "viewers": 0
+ },
+ "945764100": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "adrspeedrun_",
+  "src": "tag",
+  "viewers": 2
  },
  "945970872": {
   "games": [
@@ -67451,6 +70413,16 @@
   "name": "ruannf1",
   "src": "tag",
   "viewers": 3
+ },
+ "947766986": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "xrubini021",
+  "src": "tag",
+  "viewers": 0
  },
  "947920016": {
   "games": [
@@ -67576,6 +70548,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "951627839": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "ruanlokoo",
+  "src": "tag",
+  "viewers": 1
+ },
  "951681557": {
   "games": [
    "1867279146"
@@ -67615,7 +70597,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-29T07:21:07Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "mbtavs",
   "src": "tag",
   "viewers": 1
@@ -67659,6 +70641,16 @@
   "name": "dougs__dg",
   "src": "tag",
   "viewers": 3
+ },
+ "954417967": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "zebuiurn",
+  "src": "tag",
+  "viewers": 1
  },
  "95443131": {
   "games": [
@@ -67735,10 +70727,10 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-28T19:58:17Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "kingsizejoga",
   "src": "tag",
-  "viewers": 48
+  "viewers": 59
  },
  "956784486": {
   "games": [
@@ -67841,6 +70833,16 @@
   "name": "nikcetagg",
   "src": "tag",
   "viewers": 1
+ },
+ "960005027": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "victorarmua",
+  "src": "tag",
+  "viewers": 0
  },
  "96086089": {
   "games": [
@@ -68040,6 +71042,16 @@
   "src": "tag",
   "viewers": 1
  },
+ "966653741": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "murdas13",
+  "src": "tag",
+  "viewers": 1
+ },
  "966809622": {
   "games": [
    "1867279146"
@@ -68059,6 +71071,16 @@
   "name": "zuquinas",
   "src": "tag",
   "viewers": 2
+ },
+ "967309554": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "mathye_x",
+  "src": "tag",
+  "viewers": 1
  },
  "968322601": {
   "games": [
@@ -68119,6 +71141,16 @@
   "name": "lzkp1",
   "src": "tag",
   "viewers": 13
+ },
+ "970671769": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "nsaumm",
+  "src": "tag",
+  "viewers": 1
  },
  "970687782": {
   "games": [
@@ -68203,6 +71235,16 @@
   "name": "hermygg",
   "src": "tag",
   "viewers": 3
+ },
+ "975669994": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "tioallianz",
+  "src": "tag",
+  "viewers": 1
  },
  "97567056": {
   "games": [
@@ -68298,6 +71340,16 @@
   "name": "0proenca",
   "src": "tag",
   "viewers": 3
+ },
+ "981961036": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "wavez_aew",
+  "src": "tag",
+  "viewers": 1
  },
  "982113125": {
   "games": [
@@ -68430,7 +71482,7 @@
    "1867279146"
   ],
   "lang": "pt",
-  "last_seen": "2026-11-27T21:13:44Z",
+  "last_seen": "2026-12-03T15:03:33Z",
   "name": "heutg1",
   "src": "tag",
   "viewers": 1
@@ -68556,6 +71608,16 @@
   "lang": "pt",
   "last_seen": "2026-11-15T06:25:01Z",
   "name": "edudabx12",
+  "src": "tag",
+  "viewers": 1
+ },
+ "993901857": {
+  "games": [
+   "1867279146"
+  ],
+  "lang": "pt",
+  "last_seen": "2026-12-03T15:03:33Z",
+  "name": "wakowako188",
   "src": "tag",
   "viewers": 1
  },
