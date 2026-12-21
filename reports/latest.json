@@ -1,24 +1,24 @@
 {
- "quando": "2026-12-20T17:17:57Z",
+ "quando": "2026-12-21T05:31:48Z",
  "categoria": "Grand Theft Auto VI",
  "game_id": "1867279146",
  "janela_h": 24,
  "log": [
   "categoria: 797 clipes",
-  "lives pt ao vivo: 493; suspeitos pelo titulo: 3",
-  "clipes extras de streamers BR: 42",
-  "idioma checado pelo audio: 3 clipes"
+  "lives pt ao vivo: 297; suspeitos pelo titulo: 2",
+  "clipes extras de streamers BR: 81",
+  "idioma checado pelo audio: 4 clipes"
  ],
  "stats": {
   "pt": {
    "novos": 10,
-   "no_banco": 206,
-   "minutos_no_banco": 129.4
+   "no_banco": 210,
+   "minutos_no_banco": 131.4
   },
   "en": {
-   "novos": 36,
-   "no_banco": 469,
-   "minutos_no_banco": 277.6
+   "novos": 41,
+   "no_banco": 500,
+   "minutos_no_banco": 295.0
   }
  },
  "api_calls": 167,
@@ -321,6 +321,26 @@
     "view_count": 74
    },
    {
+    "id": "NurturingRepleteVanillaPeteZarollTie-tb2phhRHB-CJi6JC",
+    "url": "https://www.twitch.tv/hiltonerika/clip/NurturingRepleteVanillaPeteZarollTie-tb2phhRHB-CJi6JC",
+    "broadcaster_id": "1612266956",
+    "broadcaster_name": "hiltonerika",
+    "creator_name": "xDANIELZAOx",
+    "video_id": "2964416164",
+    "vod_offset": 4282,
+    "title": "VOU PRA P**** DE ROBLOX QUANDO EU QUISEEEEER!!",
+    "view_count": 55,
+    "created_at": "2026-12-20T23:32:57Z",
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/587ea7be-6c05-4535-98c6-170964e96bb5/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "duration": 23.9,
+    "language": "pt",
+    "lang": "pt",
+    "lang_src": "streamer(tag)",
+    "score": 96.3,
+    "is_featured": false,
+    "found_at": "2026-12-21T05:31:48Z"
+   },
+   {
     "broadcaster_id": "31282189",
     "broadcaster_name": "impakt",
     "created_at": "2026-12-18T13:23:30Z",
@@ -338,26 +358,6 @@
     "url": "https://www.twitch.tv/impakt/clip/ShyPlainLettuceBudStar-hCl1LtoRvrbs7ZXL",
     "video_id": "",
     "view_count": 66
-   },
-   {
-    "broadcaster_id": "937603392",
-    "broadcaster_name": "oclenis",
-    "created_at": "2026-12-14T00:44:51Z",
-    "creator_name": "yldzinn",
-    "duration": 60,
-    "found_at": "2026-12-14T03:45:39Z",
-    "id": "OutstandingSteamyBubbleteaOSsloth-XzmA5W52KV-9p9Gp",
-    "is_featured": false,
-    "lang": "pt",
-    "lang_src": "streamer(tag)",
-    "language": "pt",
-    "score": 87.9,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a5a816ca-1b2d-4ad2-af0c-c9147a833331/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "KKKKKKKKKKKKKKKKKKKKKKKK",
-    "url": "https://www.twitch.tv/oclenis/clip/OutstandingSteamyBubbleteaOSsloth-XzmA5W52KV-9p9Gp",
-    "video_id": "2958077604",
-    "view_count": 40,
-    "vod_offset": 6936
    },
    {
     "broadcaster_id": "31282189",
@@ -677,26 +677,6 @@
     "vod_offset": 1922
    },
    {
-    "broadcaster_id": "153893302",
-    "broadcaster_name": "pescocofino",
-    "created_at": "2026-12-14T00:27:24Z",
-    "creator_name": "chekevinn",
-    "duration": 9.2,
-    "found_at": "2026-12-14T03:45:39Z",
-    "id": "BeautifulEncouragingRadicchioPartyTime-LoOxOuGJMvMx5mMu",
-    "is_featured": false,
-    "lang": "pt",
-    "lang_src": "tag",
-    "language": "pt",
-    "score": 59.7,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4f9a5b64-5e02-47ca-b925-992960ce90b5/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "Como mandar musica na live",
-    "url": "https://www.twitch.tv/pescocofino/clip/BeautifulEncouragingRadicchioPartyTime-LoOxOuGJMvMx5mMu",
-    "video_id": "2957761041",
-    "view_count": 28,
-    "vod_offset": 27471
-   },
-   {
     "broadcaster_id": "165761440",
     "broadcaster_name": "BrunoMotaHD",
     "created_at": "2026-12-18T00:42:03Z",
@@ -813,6 +793,25 @@
     "video_id": "2961311675",
     "view_count": 42,
     "vod_offset": 5703
+   },
+   {
+    "broadcaster_id": "172052039",
+    "broadcaster_name": "periclaumsuado",
+    "created_at": "2026-12-20T03:34:43Z",
+    "creator_name": "dogwolfyy",
+    "duration": 27.4,
+    "found_at": "2026-12-20T04:54:45Z",
+    "id": "SmokyCaringCasetteAliens-YidMtUDxqdEYHi-C",
+    "is_featured": false,
+    "lang": "pt",
+    "lang_src": "streamer(tag)",
+    "language": "pt",
+    "score": 51.1,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/52b24efb-2f60-4309-a1cd-3795b46772e5/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "Só com o Picles capota",
+    "url": "https://www.twitch.tv/periclaumsuado/clip/SmokyCaringCasetteAliens-YidMtUDxqdEYHi-C",
+    "video_id": "",
+    "view_count": 37
    }
   ],
   "en": [
@@ -837,24 +836,24 @@
     "vod_offset": 13500
    },
    {
-    "id": "CuriousHealthyAyeayeJKanStyle-uD14lhpVUL9KO0zk",
-    "url": "https://www.twitch.tv/dragonboba_vt/clip/CuriousHealthyAyeayeJKanStyle-uD14lhpVUL9KO0zk",
     "broadcaster_id": "1473813197",
     "broadcaster_name": "dragonboba_vt",
-    "creator_name": "maloy712team",
-    "video_id": "2963415393",
-    "vod_offset": 2245,
-    "title": "woman with a bike",
-    "view_count": 25844,
     "created_at": "2026-12-19T21:56:58Z",
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/196f9e70-30bd-4481-bbe1-8fc096456b3d/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "creator_name": "maloy712team",
     "duration": 30,
-    "language": "en",
+    "found_at": "2026-12-20T17:17:57Z",
+    "id": "CuriousHealthyAyeayeJKanStyle-uD14lhpVUL9KO0zk",
+    "is_featured": false,
     "lang": "en",
     "lang_src": "tag",
+    "language": "en",
     "score": 33107.0,
-    "is_featured": false,
-    "found_at": "2026-12-20T17:17:57Z"
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/196f9e70-30bd-4481-bbe1-8fc096456b3d/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "woman with a bike",
+    "url": "https://www.twitch.tv/dragonboba_vt/clip/CuriousHealthyAyeayeJKanStyle-uD14lhpVUL9KO0zk",
+    "video_id": "2963415393",
+    "view_count": 25844,
+    "vod_offset": 2245
    },
    {
     "broadcaster_id": "136192832",
@@ -1294,6 +1293,26 @@
     "vod_offset": 17154
    },
    {
+    "broadcaster_id": "161737008",
+    "broadcaster_name": "kyootbot",
+    "created_at": "2026-12-20T06:01:44Z",
+    "creator_name": "MaxPower9002",
+    "duration": 12.3,
+    "found_at": "2026-12-20T17:17:57Z",
+    "id": "ColorfulTalentedChickpeaPanicBasket-iybEzIWowWqgsl-M",
+    "is_featured": false,
+    "lang": "en",
+    "lang_src": "tag",
+    "language": "en",
+    "score": 1026.5,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/21fcf3d8-2ec2-4bd5-a24a-01812977286f/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "Elite level parking",
+    "url": "https://www.twitch.tv/kyootbot/clip/ColorfulTalentedChickpeaPanicBasket-iybEzIWowWqgsl-M",
+    "video_id": "2963618235",
+    "view_count": 831,
+    "vod_offset": 8223
+   },
+   {
     "broadcaster_id": "91067577",
     "broadcaster_name": "Emiru",
     "created_at": "2026-12-15T23:52:45Z",
@@ -1314,24 +1333,24 @@
     "vod_offset": 19813
    },
    {
-    "id": "KawaiiTriangularTigerJonCarnage-BFM9swiRHPkHeRYd",
-    "url": "https://www.twitch.tv/persephanii/clip/KawaiiTriangularTigerJonCarnage-BFM9swiRHPkHeRYd",
     "broadcaster_id": "464828410",
     "broadcaster_name": "PERSEPHANII",
-    "creator_name": "1_MOOR",
-    "video_id": "2963597063",
-    "vod_offset": 360,
-    "title": "😭rockstar sickash",
-    "view_count": 735,
     "created_at": "2026-12-20T01:38:04Z",
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/366f1f5d-e9c1-4712-b3cc-342f4f7f5330/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "creator_name": "1_MOOR",
     "duration": 22.2,
-    "language": "en",
+    "found_at": "2026-12-20T17:17:57Z",
+    "id": "KawaiiTriangularTigerJonCarnage-BFM9swiRHPkHeRYd",
+    "is_featured": false,
     "lang": "en",
     "lang_src": "tag",
+    "language": "en",
     "score": 984.6,
-    "is_featured": false,
-    "found_at": "2026-12-20T17:17:57Z"
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/366f1f5d-e9c1-4712-b3cc-342f4f7f5330/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "😭rockstar sickash",
+    "url": "https://www.twitch.tv/persephanii/clip/KawaiiTriangularTigerJonCarnage-BFM9swiRHPkHeRYd",
+    "video_id": "2963597063",
+    "view_count": 735,
+    "vod_offset": 360
    },
    {
     "broadcaster_id": "91067577",
@@ -1474,23 +1493,43 @@
     "vod_offset": 11814
    },
    {
-    "id": "CrepuscularVictoriousYakinikuSpicyBoy-QM8MY6Ra-C5RxUFM",
-    "url": "https://www.twitch.tv/enlightenedgamerx/clip/CrepuscularVictoriousYakinikuSpicyBoy-QM8MY6Ra-C5RxUFM",
-    "broadcaster_id": "239641425",
-    "broadcaster_name": "EnlightenedGamerX",
-    "creator_name": "EnlightenedGamerX",
-    "video_id": "",
-    "title": "18+ Steamy Shower We know this is why you ladies play this game.",
-    "view_count": 535,
-    "created_at": "2026-12-20T04:36:28Z",
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/45413b25-4165-428a-a341-3352cbf2e44d/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "duration": 11.8,
-    "language": "en",
+    "broadcaster_id": "464828410",
+    "broadcaster_name": "PERSEPHANII",
+    "created_at": "2026-12-20T07:00:03Z",
+    "creator_name": "1_MOOR",
+    "duration": 34.9,
+    "found_at": "2026-12-20T17:17:57Z",
+    "id": "FurryIntelligentCoffeeSeemsGood-Pd8SjCM8eOvDWw5b",
+    "is_featured": false,
     "lang": "en",
     "lang_src": "tag",
-    "score": 753.5,
+    "language": "en",
+    "score": 759.2,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3f07ccaf-f4a6-4f51-8656-a54142557b07/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "W fit",
+    "url": "https://www.twitch.tv/persephanii/clip/FurryIntelligentCoffeeSeemsGood-Pd8SjCM8eOvDWw5b",
+    "video_id": "2963597063",
+    "view_count": 610,
+    "vod_offset": 262
+   },
+   {
+    "broadcaster_id": "239641425",
+    "broadcaster_name": "EnlightenedGamerX",
+    "created_at": "2026-12-20T04:36:28Z",
+    "creator_name": "EnlightenedGamerX",
+    "duration": 11.8,
+    "found_at": "2026-12-20T17:17:57Z",
+    "id": "CrepuscularVictoriousYakinikuSpicyBoy-QM8MY6Ra-C5RxUFM",
     "is_featured": false,
-    "found_at": "2026-12-20T17:17:57Z"
+    "lang": "en",
+    "lang_src": "tag",
+    "language": "en",
+    "score": 753.5,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/45413b25-4165-428a-a341-3352cbf2e44d/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "18+ Steamy Shower We know this is why you ladies play this game.",
+    "url": "https://www.twitch.tv/enlightenedgamerx/clip/CrepuscularVictoriousYakinikuSpicyBoy-QM8MY6Ra-C5RxUFM",
+    "video_id": "",
+    "view_count": 535
    },
    {
     "broadcaster_id": "23936415",
@@ -1570,45 +1609,6 @@
     "video_id": "2959349820",
     "view_count": 567,
     "vod_offset": 5137
-   },
-   {
-    "broadcaster_id": "184336761",
-    "broadcaster_name": "Acie",
-    "created_at": "2026-12-19T01:10:03Z",
-    "creator_name": "Ashe770",
-    "duration": 25.1,
-    "found_at": "2026-12-19T16:59:23Z",
-    "id": "ImportantHedonisticPigPunchTrees-O6RWMN_1XdLQymKv",
-    "is_featured": false,
-    "lang": "en",
-    "lang_src": "tag",
-    "language": "en",
-    "score": 711.1,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1abf8d7c-3763-45e2-bbc9-635f0caa7e6d/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "LMAO",
-    "url": "https://www.twitch.tv/acie/clip/ImportantHedonisticPigPunchTrees-O6RWMN_1XdLQymKv",
-    "video_id": "2962392670",
-    "view_count": 532,
-    "vod_offset": 17559
-   },
-   {
-    "broadcaster_id": "25725272",
-    "broadcaster_name": "Vinesauce",
-    "created_at": "2026-12-16T06:28:03Z",
-    "creator_name": "OfficialJlipper",
-    "duration": 30,
-    "found_at": "2026-12-16T21:00:45Z",
-    "id": "WiseEncouragingPigeonSeemsGood-2aVqju5xbYlmapLZ",
-    "is_featured": false,
-    "lang": "en",
-    "lang_src": "tag",
-    "language": "en",
-    "score": 708.8,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/58494946-2e0a-4182-8740-9b47b6254e1c/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "Swinging it around for all to see",
-    "url": "https://www.twitch.tv/vinesauce/clip/WiseEncouragingPigeonSeemsGood-2aVqju5xbYlmapLZ",
-    "video_id": "",
-    "view_count": 573
    }
   ]
  }
