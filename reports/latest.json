@@ -1,27 +1,27 @@
 {
- "quando": "2026-12-25T05:55:24Z",
+ "quando": "2026-12-25T18:41:49Z",
  "categoria": "Grand Theft Auto VI",
  "game_id": "1867279146",
  "janela_h": 24,
  "log": [
-  "categoria: 797 clipes",
-  "lives pt ao vivo: 202; suspeitos pelo titulo: 1",
-  "clipes extras de streamers BR: 58",
-  "idioma checado pelo audio: 0 clipes"
+  "categoria: 794 clipes",
+  "lives pt ao vivo: 357; suspeitos pelo titulo: 3",
+  "clipes extras de streamers BR: 89",
+  "idioma checado pelo audio: 3 clipes"
  ],
  "stats": {
   "pt": {
-   "novos": 9,
-   "no_banco": 187,
-   "minutos_no_banco": 113.7
+   "novos": 3,
+   "no_banco": 175,
+   "minutos_no_banco": 104.4
   },
   "en": {
-   "novos": 14,
-   "no_banco": 487,
-   "minutos_no_banco": 293.0
+   "novos": 10,
+   "no_banco": 463,
+   "minutos_no_banco": 278.4
   }
  },
- "api_calls": 166,
+ "api_calls": 167,
  "top": {
   "pt": [
    {
@@ -458,25 +458,6 @@
     "view_count": 87
    },
    {
-    "broadcaster_id": "31282189",
-    "broadcaster_name": "impakt",
-    "created_at": "2026-12-18T13:11:49Z",
-    "creator_name": "apremidi",
-    "duration": 29.9,
-    "found_at": "2026-12-18T17:42:28Z",
-    "id": "SpinelessArbitraryHumanNerfBlueBlaster-o3BJ4VCrpR3IwE7L",
-    "is_featured": false,
-    "lang": "pt",
-    "lang_src": "streamer(tag)",
-    "language": "pt",
-    "score": 109.5,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3caae490-5ca3-4444-b2bc-6e594937aafb/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "Claramente n tem carta",
-    "url": "https://www.twitch.tv/impakt/clip/SpinelessArbitraryHumanNerfBlueBlaster-o3BJ4VCrpR3IwE7L",
-    "video_id": "",
-    "view_count": 82
-   },
-   {
     "broadcaster_id": "39272973",
     "broadcaster_name": "Dukoth",
     "created_at": "2026-12-19T23:54:43Z",
@@ -515,25 +496,6 @@
     "video_id": "2938861519",
     "view_count": 79,
     "vod_offset": 14481
-   },
-   {
-    "broadcaster_id": "31282189",
-    "broadcaster_name": "impakt",
-    "created_at": "2026-12-18T13:23:30Z",
-    "creator_name": "impakt",
-    "duration": 30,
-    "found_at": "2026-12-18T17:42:28Z",
-    "id": "ShyPlainLettuceBudStar-hCl1LtoRvrbs7ZXL",
-    "is_featured": false,
-    "lang": "pt",
-    "lang_src": "streamer(tag)",
-    "language": "pt",
-    "score": 88.4,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f387c4b9-d71f-4a0a-a4d6-3c9dc26ca648/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "✅ VAMOS PARA O ACT 5! Estamos QUASE no FIM de GTA 6 ! ℹ️ !GiveawayDezembro !instant !corsair !samsung !jogos",
-    "url": "https://www.twitch.tv/impakt/clip/ShyPlainLettuceBudStar-hCl1LtoRvrbs7ZXL",
-    "video_id": "",
-    "view_count": 66
    },
    {
     "broadcaster_id": "544241532",
@@ -806,6 +768,45 @@
     "url": "https://www.twitch.tv/9miller_thereal1/clip/AntediluvianAmazonianWhaleDuDudu-mvl2YaOnNLaWb39D",
     "video_id": "",
     "view_count": 51
+   },
+   {
+    "broadcaster_id": "28579002",
+    "broadcaster_name": "Cellbit",
+    "created_at": "2026-12-19T08:35:20Z",
+    "creator_name": "Zeexys",
+    "duration": 31,
+    "found_at": "2026-12-19T16:59:23Z",
+    "id": "PuzzledCoweringSandwichKappa-n65n3-SgY5LTbUvH",
+    "is_featured": false,
+    "lang": "pt",
+    "lang_src": "streamer(tag)",
+    "language": "pt",
+    "score": 63.4,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a8bd1abd-4774-4d2c-9a12-3e8f790957fe/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "jason encontrando lucia",
+    "url": "https://www.twitch.tv/cellbit/clip/PuzzledCoweringSandwichKappa-n65n3-SgY5LTbUvH",
+    "video_id": "2949184854",
+    "view_count": 50,
+    "vod_offset": 22116
+   },
+   {
+    "broadcaster_id": "469442866",
+    "broadcaster_name": "notLisanna",
+    "created_at": "2026-12-24T04:05:56Z",
+    "creator_name": "notLisanna",
+    "duration": 30,
+    "found_at": "2026-12-24T18:43:38Z",
+    "id": "CrazyElatedCockroachRiPepperonis-g5dP0id-oSM6esRo",
+    "is_featured": false,
+    "lang": "pt",
+    "lang_src": "streamer(tag)",
+    "language": "pt",
+    "score": 62.6,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/18838234-5642-4268-9583-ceb3fdd6e417/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "30 graus em SP 20h da noite. continuando gta..... | !wishlist de natal < !bits !pix",
+    "url": "https://www.twitch.tv/notlisanna/clip/CrazyElatedCockroachRiPepperonis-g5dP0id-oSM6esRo",
+    "video_id": "",
+    "view_count": 46
    }
   ],
   "en": [
@@ -970,6 +971,26 @@
     "vod_offset": 12540
    },
    {
+    "broadcaster_id": "67450965",
+    "broadcaster_name": "PatStaresAt",
+    "created_at": "2026-12-24T20:15:16Z",
+    "creator_name": "DatAsuna",
+    "duration": 42.2,
+    "found_at": "2026-12-25T05:55:24Z",
+    "id": "ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8",
+    "is_featured": false,
+    "lang": "en",
+    "lang_src": "tag",
+    "language": "en",
+    "score": 2147.2,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7f4370b6-b67c-44fd-9e2a-4541a05ddfea/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "Crazy Talk claims another victim",
+    "url": "https://www.twitch.tv/patstaresat/clip/ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8",
+    "video_id": "2967828408",
+    "view_count": 1724,
+    "vod_offset": 8246
+   },
+   {
     "broadcaster_id": "23936415",
     "broadcaster_name": "Jerma985",
     "created_at": "2026-12-19T01:17:49Z",
@@ -1029,26 +1050,6 @@
     "view_count": 1302
    },
    {
-    "id": "ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8",
-    "url": "https://www.twitch.tv/patstaresat/clip/ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8",
-    "broadcaster_id": "67450965",
-    "broadcaster_name": "PatStaresAt",
-    "creator_name": "DatAsuna",
-    "video_id": "2967828408",
-    "vod_offset": 8246,
-    "title": "Crazy Talk claims another victim",
-    "view_count": 998,
-    "created_at": "2026-12-24T20:15:16Z",
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7f4370b6-b67c-44fd-9e2a-4541a05ddfea/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "duration": 42.2,
-    "language": "en",
-    "lang": "en",
-    "lang_src": "tag",
-    "score": 1511.2,
-    "is_featured": false,
-    "found_at": "2026-12-25T05:55:24Z"
-   },
-   {
     "broadcaster_id": "27545017",
     "broadcaster_name": "Chloe__IRL",
     "created_at": "2026-12-22T20:33:57Z",
@@ -1086,26 +1087,6 @@
     "url": "https://www.twitch.tv/thebrog/clip/SuperEnchantingDeerAMPEnergy-ihsu7PiIN39sXZcM",
     "video_id": "",
     "view_count": 1092
-   },
-   {
-    "broadcaster_id": "158439553",
-    "broadcaster_name": "Aryssa614",
-    "created_at": "2026-12-18T18:32:19Z",
-    "creator_name": "BayanW",
-    "duration": 9.6,
-    "found_at": "2026-12-19T05:04:43Z",
-    "id": "SpunkyTrustworthyHyenaDeIlluminati-DiiUtioyXdV0AwfM",
-    "is_featured": true,
-    "lang": "en",
-    "lang_src": "tag",
-    "language": "en",
-    "score": 1334.8,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9d70018d-8945-4d09-98d6-9281a61053d8/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "you have nice tatas",
-    "url": "https://www.twitch.tv/aryssa614/clip/SpunkyTrustworthyHyenaDeIlluminati-DiiUtioyXdV0AwfM",
-    "video_id": "2962160296",
-    "view_count": 932,
-    "vod_offset": 11014
    },
    {
     "broadcaster_id": "78738197",
@@ -1603,6 +1584,26 @@
     "video_id": "2967218956",
     "view_count": 576,
     "vod_offset": 1336
+   },
+   {
+    "broadcaster_id": "457124238",
+    "broadcaster_name": "AdrianaChechik_",
+    "created_at": "2026-12-21T06:34:50Z",
+    "creator_name": "AdrianaChechik_",
+    "duration": 30,
+    "found_at": "2026-12-21T21:02:33Z",
+    "id": "CreativeGrossTrayOneHand-Ylt44tt4MdOsLV4Z",
+    "is_featured": false,
+    "lang": "en",
+    "lang_src": "tag",
+    "language": "en",
+    "score": 727.3,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/00524f35-fade-4cfd-ac1c-9c51e9b5c4e3/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "DAY 10 CH #3 GTA VI [PS5 Pro]",
+    "url": "https://www.twitch.tv/adrianachechik_/clip/CreativeGrossTrayOneHand-Ylt44tt4MdOsLV4Z",
+    "video_id": "2964692191",
+    "view_count": 533,
+    "vod_offset": 5028
    }
   ]
  }
