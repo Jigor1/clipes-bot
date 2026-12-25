@@ -1,27 +1,27 @@
 {
- "quando": "2026-12-24T18:43:38Z",
+ "quando": "2026-12-25T05:55:24Z",
  "categoria": "Grand Theft Auto VI",
  "game_id": "1867279146",
  "janela_h": 24,
  "log": [
-  "categoria: 795 clipes",
-  "lives pt ao vivo: 392; suspeitos pelo titulo: 3",
-  "clipes extras de streamers BR: 83",
-  "idioma checado pelo audio: 1 clipes"
+  "categoria: 797 clipes",
+  "lives pt ao vivo: 202; suspeitos pelo titulo: 1",
+  "clipes extras de streamers BR: 58",
+  "idioma checado pelo audio: 0 clipes"
  ],
  "stats": {
   "pt": {
-   "novos": 11,
-   "no_banco": 201,
-   "minutos_no_banco": 124.2
+   "novos": 9,
+   "no_banco": 187,
+   "minutos_no_banco": 113.7
   },
   "en": {
-   "novos": 20,
-   "no_banco": 511,
-   "minutos_no_banco": 307.3
+   "novos": 14,
+   "no_banco": 487,
+   "minutos_no_banco": 293.0
   }
  },
- "api_calls": 167,
+ "api_calls": 166,
  "top": {
   "pt": [
    {
@@ -85,24 +85,24 @@
     "vod_offset": 2644
    },
    {
-    "id": "WanderingFlirtyNostrilNotATK-cktyPSx_xyL1VKUd",
-    "url": "https://www.twitch.tv/tvgnobrega/clip/WanderingFlirtyNostrilNotATK-cktyPSx_xyL1VKUd",
     "broadcaster_id": "577880510",
     "broadcaster_name": "TvgNobrega",
-    "creator_name": "TvgNobrega",
-    "video_id": "2966717801",
-    "vod_offset": 15218,
-    "title": "Em uma boa hora",
-    "view_count": 588,
     "created_at": "2026-12-23T19:14:37Z",
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6219c828-df4f-4b1c-9392-78559c997286/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "creator_name": "TvgNobrega",
     "duration": 51.6,
-    "language": "pt",
+    "found_at": "2026-12-24T18:43:38Z",
+    "id": "WanderingFlirtyNostrilNotATK-cktyPSx_xyL1VKUd",
+    "is_featured": false,
     "lang": "pt",
     "lang_src": "streamer(tag)",
+    "language": "pt",
     "score": 726.4,
-    "is_featured": false,
-    "found_at": "2026-12-24T18:43:38Z"
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6219c828-df4f-4b1c-9392-78559c997286/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "Em uma boa hora",
+    "url": "https://www.twitch.tv/tvgnobrega/clip/WanderingFlirtyNostrilNotATK-cktyPSx_xyL1VKUd",
+    "video_id": "2966717801",
+    "view_count": 588,
+    "vod_offset": 15218
    },
    {
     "broadcaster_id": "577880510",
@@ -265,24 +265,24 @@
     "vod_offset": 4282
    },
    {
-    "id": "ManlySourWerewolfGivePLZ-InkSgKX2hOTPMdHz",
-    "url": "https://www.twitch.tv/tvgnobrega/clip/ManlySourWerewolfGivePLZ-InkSgKX2hOTPMdHz",
     "broadcaster_id": "577880510",
     "broadcaster_name": "TvgNobrega",
-    "creator_name": "TvgNobrega",
-    "video_id": "2966717801",
-    "vod_offset": 9083,
-    "title": "Com jeitinho né",
-    "view_count": 257,
     "created_at": "2026-12-23T19:06:51Z",
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/40307aa1-9a70-4803-8375-a3e2b775dddf/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "creator_name": "TvgNobrega",
     "duration": 43.2,
-    "language": "pt",
+    "found_at": "2026-12-24T18:43:38Z",
+    "id": "ManlySourWerewolfGivePLZ-InkSgKX2hOTPMdHz",
+    "is_featured": false,
     "lang": "pt",
     "lang_src": "streamer(tag)",
+    "language": "pt",
     "score": 317.2,
-    "is_featured": false,
-    "found_at": "2026-12-24T18:43:38Z"
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/40307aa1-9a70-4803-8375-a3e2b775dddf/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "Com jeitinho né",
+    "url": "https://www.twitch.tv/tvgnobrega/clip/ManlySourWerewolfGivePLZ-InkSgKX2hOTPMdHz",
+    "video_id": "2966717801",
+    "view_count": 257,
+    "vod_offset": 9083
    },
    {
     "broadcaster_id": "280350131",
@@ -302,26 +302,6 @@
     "url": "https://www.twitch.tv/laniisu/clip/BrainyFilthySnakeBigBrother-g4PFejLe94Ekjfxc",
     "video_id": "",
     "view_count": 205
-   },
-   {
-    "broadcaster_id": "58115154",
-    "broadcaster_name": "mount",
-    "created_at": "2026-12-17T22:48:49Z",
-    "creator_name": "aIisim",
-    "duration": 30,
-    "found_at": "2026-12-18T05:15:20Z",
-    "id": "CaringOriginalGoldfishHoneyBadger--EFZJDopFlZCiJZz",
-    "is_featured": false,
-    "lang": "pt",
-    "lang_src": "streamer(tag)",
-    "language": "pt",
-    "score": 215.0,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/134da1f9-30c5-414d-85f1-3278d42d0045/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "200 / (81%) poe com amigos e gtazinho | !alura",
-    "url": "https://www.twitch.tv/mount/clip/CaringOriginalGoldfishHoneyBadger--EFZJDopFlZCiJZz",
-    "video_id": "2961428587",
-    "view_count": 167,
-    "vod_offset": 14474
    },
    {
     "broadcaster_id": "280036741",
@@ -770,26 +750,6 @@
     "vod_offset": 8717
    },
    {
-    "broadcaster_id": "626207861",
-    "broadcaster_name": "dhiegoholliver_",
-    "created_at": "2026-12-17T18:44:03Z",
-    "creator_name": "dhiegoholliver_",
-    "duration": 44.2,
-    "found_at": "2026-12-18T05:15:20Z",
-    "id": "BravePeacefulReubenMikeHogu-dLmHoXBgNgFqEbTL",
-    "is_featured": false,
-    "lang": "pt",
-    "lang_src": "tag",
-    "language": "pt",
-    "score": 70.7,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ce4e57e9-9b4b-48b1-a6fe-da09018496e8/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "bonnie clyde",
-    "url": "https://www.twitch.tv/dhiegoholliver_/clip/BravePeacefulReubenMikeHogu-dLmHoXBgNgFqEbTL",
-    "video_id": "2960811206",
-    "view_count": 57,
-    "vod_offset": 8185
-   },
-   {
     "broadcaster_id": "1612266956",
     "broadcaster_name": "hiltonerika",
     "created_at": "2026-12-21T03:00:03Z",
@@ -808,6 +768,44 @@
     "video_id": "2964416164",
     "view_count": 53,
     "vod_offset": 1649
+   },
+   {
+    "broadcaster_id": "544241532",
+    "broadcaster_name": "MahMoojen",
+    "created_at": "2026-12-20T22:18:26Z",
+    "creator_name": "rAdrianoLPZ",
+    "duration": 30,
+    "found_at": "2026-12-21T05:31:48Z",
+    "id": "SuccessfulHonorableCoffeeJonCarnage-5-WofSunKbhu7ZFU",
+    "is_featured": false,
+    "lang": "pt",
+    "lang_src": "streamer(tag)",
+    "language": "pt",
+    "score": 68.3,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e43e282a-c982-482a-9e2d-936eb178ac9f/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "so safadeza",
+    "url": "https://www.twitch.tv/mahmoojen/clip/SuccessfulHonorableCoffeeJonCarnage-5-WofSunKbhu7ZFU",
+    "video_id": "",
+    "view_count": 55
+   },
+   {
+    "broadcaster_id": "477131976",
+    "broadcaster_name": "9miller_thereal1",
+    "created_at": "2026-12-20T00:45:41Z",
+    "creator_name": "fontoura17_",
+    "duration": 28,
+    "found_at": "2026-12-20T04:54:45Z",
+    "id": "AntediluvianAmazonianWhaleDuDudu-mvl2YaOnNLaWb39D",
+    "is_featured": false,
+    "lang": "pt",
+    "lang_src": "streamer(tag)",
+    "language": "pt",
+    "score": 67.5,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/57269f9e-bc5c-4521-a185-a70e1314dd9f/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "GOTY",
+    "url": "https://www.twitch.tv/9miller_thereal1/clip/AntediluvianAmazonianWhaleDuDudu-mvl2YaOnNLaWb39D",
+    "video_id": "",
+    "view_count": 51
    }
   ],
   "en": [
@@ -870,26 +868,6 @@
     "video_id": "2965170062",
     "view_count": 4940,
     "vod_offset": 20982
-   },
-   {
-    "broadcaster_id": "161737008",
-    "broadcaster_name": "kyootbot",
-    "created_at": "2026-12-18T05:43:00Z",
-    "creator_name": "tibletz___",
-    "duration": 11.6,
-    "found_at": "2026-12-18T17:42:28Z",
-    "id": "AssiduousEsteemedSrirachaOMGScoots-JFpDZB-ItHYh8vaX",
-    "is_featured": false,
-    "lang": "en",
-    "lang_src": "tag",
-    "language": "en",
-    "score": 5042.7,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1444a6c0-58a8-472b-b70e-1a6ef9c70358/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "Driver",
-    "url": "https://www.twitch.tv/kyootbot/clip/AssiduousEsteemedSrirachaOMGScoots-JFpDZB-ItHYh8vaX",
-    "video_id": "2961695552",
-    "view_count": 4078,
-    "vod_offset": 1711
    },
    {
     "broadcaster_id": "608875668",
@@ -1012,25 +990,6 @@
     "vod_offset": 14678
    },
    {
-    "broadcaster_id": "25725272",
-    "broadcaster_name": "Vinesauce",
-    "created_at": "2026-12-18T05:50:03Z",
-    "creator_name": "Pikazapper",
-    "duration": 32.5,
-    "found_at": "2026-12-18T17:42:28Z",
-    "id": "EagerInnocentTildePeteZaroll-m8QcElDqYN2bsLM0",
-    "is_featured": true,
-    "lang": "en",
-    "lang_src": "tag",
-    "language": "en",
-    "score": 1809.0,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/61528d6f-f650-4709-a8f3-35de8aa802cc/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "It's GONE",
-    "url": "https://www.twitch.tv/vinesauce/clip/EagerInnocentTildePeteZaroll-m8QcElDqYN2bsLM0",
-    "video_id": "",
-    "view_count": 1271
-   },
-   {
     "broadcaster_id": "83402203",
     "broadcaster_name": "fuslie",
     "created_at": "2026-12-22T02:50:02Z",
@@ -1068,6 +1027,26 @@
     "url": "https://www.twitch.tv/vinesauce/clip/RespectfulAffluentPotatoMVGame-7zv-VTInmXQiDFBx",
     "video_id": "",
     "view_count": 1302
+   },
+   {
+    "id": "ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8",
+    "url": "https://www.twitch.tv/patstaresat/clip/ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8",
+    "broadcaster_id": "67450965",
+    "broadcaster_name": "PatStaresAt",
+    "creator_name": "DatAsuna",
+    "video_id": "2967828408",
+    "vod_offset": 8246,
+    "title": "Crazy Talk claims another victim",
+    "view_count": 998,
+    "created_at": "2026-12-24T20:15:16Z",
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7f4370b6-b67c-44fd-9e2a-4541a05ddfea/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "duration": 42.2,
+    "language": "en",
+    "lang": "en",
+    "lang_src": "tag",
+    "score": 1511.2,
+    "is_featured": false,
+    "found_at": "2026-12-25T05:55:24Z"
    },
    {
     "broadcaster_id": "27545017",
@@ -1229,6 +1208,26 @@
     "vod_offset": 3770
    },
    {
+    "broadcaster_id": "198758158",
+    "broadcaster_name": "parkenharbor",
+    "created_at": "2026-12-24T07:27:56Z",
+    "creator_name": "ImNotDeivid",
+    "duration": 34.4,
+    "found_at": "2026-12-24T18:43:38Z",
+    "id": "DarkZanyCarabeefPastaThat-kUbPHnZDulqpzjZD",
+    "is_featured": false,
+    "lang": "en",
+    "lang_src": "tag",
+    "language": "en",
+    "score": 995.0,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5f93338a-728b-483f-a003-c09e84283e74/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "LUCIA WHY?",
+    "url": "https://www.twitch.tv/parkenharbor/clip/DarkZanyCarabeefPastaThat-kUbPHnZDulqpzjZD",
+    "video_id": "2967184757",
+    "view_count": 799,
+    "vod_offset": 29799
+   },
+   {
     "broadcaster_id": "464828410",
     "broadcaster_name": "PERSEPHANII",
     "created_at": "2026-12-20T01:38:04Z",
@@ -1345,26 +1344,6 @@
     "url": "https://www.twitch.tv/suko/clip/ProductiveGoldenMallardWoofer-CVsstAME9TLFhH1y",
     "video_id": "",
     "view_count": 723
-   },
-   {
-    "broadcaster_id": "1222685621",
-    "broadcaster_name": "isthisemmiep",
-    "created_at": "2026-12-18T04:24:58Z",
-    "creator_name": "Ronsou",
-    "duration": 30,
-    "found_at": "2026-12-18T17:42:28Z",
-    "id": "AdventurousFamousClintmullinsNomNom-pDj3Wt5ZV_sueImY",
-    "is_featured": false,
-    "lang": "en",
-    "lang_src": "tag",
-    "language": "en",
-    "score": 864.7,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1af09eeb-884c-4bbf-bcc2-81cc89a7156c/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "ARE WE BOB THE BUILDER! !socials !discord",
-    "url": "https://www.twitch.tv/isthisemmiep/clip/AdventurousFamousClintmullinsNomNom-pDj3Wt5ZV_sueImY",
-    "video_id": "2961861196",
-    "view_count": 621,
-    "vod_offset": 64
    },
    {
     "broadcaster_id": "457124238",
@@ -1604,6 +1583,26 @@
     "video_id": "2966214674",
     "view_count": 566,
     "vod_offset": 16182
+   },
+   {
+    "broadcaster_id": "237528876",
+    "broadcaster_name": "PaigeTheWitch",
+    "created_at": "2026-12-24T00:21:04Z",
+    "creator_name": "SlandorGaming",
+    "duration": 60,
+    "found_at": "2026-12-24T05:58:48Z",
+    "id": "AmericanPoorHamPanicBasket-iO9QAgIHBu0Ke5Ha",
+    "is_featured": false,
+    "lang": "en",
+    "lang_src": "tag",
+    "language": "en",
+    "score": 745.6,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/049da8da-08d9-4cb6-820b-65d6785d6409/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "Drop And Roll",
+    "url": "https://www.twitch.tv/paigethewitch/clip/AmericanPoorHamPanicBasket-iO9QAgIHBu0Ke5Ha",
+    "video_id": "2967218956",
+    "view_count": 576,
+    "vod_offset": 1336
    }
   ]
  }
