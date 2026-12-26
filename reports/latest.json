@@ -1,27 +1,27 @@
 {
- "quando": "2026-12-25T18:41:49Z",
+ "quando": "2026-12-26T05:47:53Z",
  "categoria": "Grand Theft Auto VI",
  "game_id": "1867279146",
  "janela_h": 24,
  "log": [
-  "categoria: 794 clipes",
-  "lives pt ao vivo: 357; suspeitos pelo titulo: 3",
-  "clipes extras de streamers BR: 89",
-  "idioma checado pelo audio: 3 clipes"
+  "categoria: 799 clipes",
+  "lives pt ao vivo: 245; suspeitos pelo titulo: 1",
+  "clipes extras de streamers BR: 91",
+  "idioma checado pelo audio: 0 clipes"
  ],
  "stats": {
   "pt": {
-   "novos": 3,
-   "no_banco": 175,
-   "minutos_no_banco": 104.4
+   "novos": 4,
+   "no_banco": 153,
+   "minutos_no_banco": 90.9
   },
   "en": {
-   "novos": 10,
-   "no_banco": 463,
-   "minutos_no_banco": 278.4
+   "novos": 14,
+   "no_banco": 422,
+   "minutos_no_banco": 254.5
   }
  },
- "api_calls": 167,
+ "api_calls": 166,
  "top": {
   "pt": [
    {
@@ -83,6 +83,26 @@
     "video_id": "2962063842",
     "view_count": 2770,
     "vod_offset": 2644
+   },
+   {
+    "id": "GoldenNiceSquirrelPJSalt-8LU3Ldaw0CInl6mo",
+    "url": "https://www.twitch.tv/tvgnobrega/clip/GoldenNiceSquirrelPJSalt-8LU3Ldaw0CInl6mo",
+    "broadcaster_id": "577880510",
+    "broadcaster_name": "TvgNobrega",
+    "creator_name": "TvgNobrega",
+    "video_id": "2968480428",
+    "vod_offset": 2838,
+    "title": "Deu ruim de novo gente que isso desmontou o caminhão",
+    "view_count": 631,
+    "created_at": "2026-12-25T15:50:08Z",
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/889a60e1-fe6c-4610-b965-6e508eced03d/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "duration": 30,
+    "language": "pt",
+    "lang": "pt",
+    "lang_src": "streamer(tag)",
+    "score": 868.2,
+    "is_featured": false,
+    "found_at": "2026-12-26T05:47:53Z"
    },
    {
     "broadcaster_id": "577880510",
@@ -302,6 +322,25 @@
     "url": "https://www.twitch.tv/laniisu/clip/BrainyFilthySnakeBigBrother-g4PFejLe94Ekjfxc",
     "video_id": "",
     "view_count": 205
+   },
+   {
+    "id": "BoxyDrabSproutPoooound-EPeEtJ4WPz9Iwc0h",
+    "url": "https://www.twitch.tv/omaxbro/clip/BoxyDrabSproutPoooound-EPeEtJ4WPz9Iwc0h",
+    "broadcaster_id": "484778713",
+    "broadcaster_name": "omaxbro",
+    "creator_name": "omaxbro",
+    "video_id": "",
+    "title": "GTA 6 É MUITO BOM!, só Deus na causa! ✓ • !pix",
+    "view_count": 145,
+    "created_at": "2026-12-25T22:30:05Z",
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/435b9085-43cf-4296-8db7-7aba7808c39d/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "duration": 30,
+    "language": "pt",
+    "lang": "pt",
+    "lang_src": "streamer(tag)",
+    "score": 238.6,
+    "is_featured": false,
+    "found_at": "2026-12-26T05:47:53Z"
    },
    {
     "broadcaster_id": "280036741",
@@ -653,26 +692,6 @@
     "vod_offset": 4574
    },
    {
-    "broadcaster_id": "58115154",
-    "broadcaster_name": "mount",
-    "created_at": "2026-12-18T21:43:39Z",
-    "creator_name": "zannom1",
-    "duration": 60,
-    "found_at": "2026-12-19T05:04:43Z",
-    "id": "BetterAstuteSlothDatSheffy-CJS9lzbcxipH2-p3",
-    "is_featured": false,
-    "lang": "pt",
-    "lang_src": "streamer(tag)",
-    "language": "pt",
-    "score": 74.4,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/613146bb-6f8a-4901-b5a7-fe60c7ff2039/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "Reação surpresa 70/100",
-    "url": "https://www.twitch.tv/mount/clip/BetterAstuteSlothDatSheffy-CJS9lzbcxipH2-p3",
-    "video_id": "2962303698",
-    "view_count": 58,
-    "vod_offset": 11338
-   },
-   {
     "broadcaster_id": "544241532",
     "broadcaster_name": "MahMoojen",
     "created_at": "2026-12-20T23:43:59Z",
@@ -788,25 +807,6 @@
     "video_id": "2949184854",
     "view_count": 50,
     "vod_offset": 22116
-   },
-   {
-    "broadcaster_id": "469442866",
-    "broadcaster_name": "notLisanna",
-    "created_at": "2026-12-24T04:05:56Z",
-    "creator_name": "notLisanna",
-    "duration": 30,
-    "found_at": "2026-12-24T18:43:38Z",
-    "id": "CrazyElatedCockroachRiPepperonis-g5dP0id-oSM6esRo",
-    "is_featured": false,
-    "lang": "pt",
-    "lang_src": "streamer(tag)",
-    "language": "pt",
-    "score": 62.6,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/18838234-5642-4268-9583-ceb3fdd6e417/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "30 graus em SP 20h da noite. continuando gta..... | !wishlist de natal < !bits !pix",
-    "url": "https://www.twitch.tv/notlisanna/clip/CrazyElatedCockroachRiPepperonis-g5dP0id-oSM6esRo",
-    "video_id": "",
-    "view_count": 46
    }
   ],
   "en": [
@@ -991,26 +991,6 @@
     "vod_offset": 8246
    },
    {
-    "broadcaster_id": "23936415",
-    "broadcaster_name": "Jerma985",
-    "created_at": "2026-12-19T01:17:49Z",
-    "creator_name": "spinklebingley",
-    "duration": 18.9,
-    "found_at": "2026-12-19T05:04:43Z",
-    "id": "WiseCogentCourgetteGOWSkull--3njuIy9fLiVbJuB",
-    "is_featured": false,
-    "lang": "en",
-    "lang_src": "tag",
-    "language": "en",
-    "score": 1865.4,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/88e2f1b0-b0a6-4872-a55d-510d2511e606/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "SHOTGUN",
-    "url": "https://www.twitch.tv/jerma985/clip/WiseCogentCourgetteGOWSkull--3njuIy9fLiVbJuB",
-    "video_id": "2962439470",
-    "view_count": 1393,
-    "vod_offset": 14678
-   },
-   {
     "broadcaster_id": "83402203",
     "broadcaster_name": "fuslie",
     "created_at": "2026-12-22T02:50:02Z",
@@ -1107,26 +1087,6 @@
     "video_id": "2965170062",
     "view_count": 1065,
     "vod_offset": 2994
-   },
-   {
-    "broadcaster_id": "23936415",
-    "broadcaster_name": "Jerma985",
-    "created_at": "2026-12-19T00:39:17Z",
-    "creator_name": "WOOPOOPOPS",
-    "duration": 9.8,
-    "found_at": "2026-12-19T05:04:43Z",
-    "id": "SucculentFrigidCheesecakeVoteNay-AxdwbrG-oWz3XSTA",
-    "is_featured": false,
-    "lang": "en",
-    "lang_src": "tag",
-    "language": "en",
-    "score": 1182.6,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fabfa933-4426-424b-a6c1-a5771682f236/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "jumpscare",
-    "url": "https://www.twitch.tv/jerma985/clip/SucculentFrigidCheesecakeVoteNay-AxdwbrG-oWz3XSTA",
-    "video_id": "2962439470",
-    "view_count": 891,
-    "vod_offset": 12299
    },
    {
     "broadcaster_id": "100901794",
@@ -1347,26 +1307,6 @@
     "vod_offset": 8218
    },
    {
-    "broadcaster_id": "23936415",
-    "broadcaster_name": "Jerma985",
-    "created_at": "2026-12-19T01:19:43Z",
-    "creator_name": "scrugglycruster",
-    "duration": 30,
-    "found_at": "2026-12-19T05:04:43Z",
-    "id": "BlindingAuspiciousYogurtMrDestructoid-g4WbOwJeYrcqTMS1",
-    "is_featured": false,
-    "lang": "en",
-    "lang_src": "tag",
-    "language": "en",
-    "score": 840.0,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5dbfe28c-9cb9-4680-83e9-69fc6d8e4f1d/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "EXECUTION",
-    "url": "https://www.twitch.tv/jerma985/clip/BlindingAuspiciousYogurtMrDestructoid-g4WbOwJeYrcqTMS1",
-    "video_id": "2962439470",
-    "view_count": 627,
-    "vod_offset": 14802
-   },
-   {
     "broadcaster_id": "189152381",
     "broadcaster_name": "Samwitch",
     "created_at": "2026-12-23T21:19:30Z",
@@ -1467,24 +1407,24 @@
     "vod_offset": 13434
    },
    {
-    "broadcaster_id": "158439553",
-    "broadcaster_name": "Aryssa614",
-    "created_at": "2026-12-18T18:45:29Z",
-    "creator_name": "BayanW",
-    "duration": 14.8,
-    "found_at": "2026-12-19T05:04:43Z",
-    "id": "TrappedFreezingTrayGOWSkull-MKITMXCuoIwjfaK4",
-    "is_featured": true,
+    "id": "PeacefulColdbloodedEyeballTTours-CPdu_-M3zPj8ZJ0p",
+    "url": "https://www.twitch.tv/vinesauce/clip/PeacefulColdbloodedEyeballTTours-CPdu_-M3zPj8ZJ0p",
+    "broadcaster_id": "25725272",
+    "broadcaster_name": "Vinesauce",
+    "creator_name": "AgentRedJackal",
+    "video_id": "2966968919",
+    "vod_offset": 7980,
+    "title": "How do I shot parachute",
+    "view_count": 465,
+    "created_at": "2026-12-25T18:37:11Z",
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/76b24bf3-525a-4d7d-ba60-8ff53d8b1eac/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "duration": 60,
+    "language": "en",
     "lang": "en",
     "lang_src": "tag",
-    "language": "en",
-    "score": 773.3,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/27eb7fa1-e65e-43df-bfbe-80160bf2f57f/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "Where is jason",
-    "url": "https://www.twitch.tv/aryssa614/clip/TrappedFreezingTrayGOWSkull-MKITMXCuoIwjfaK4",
-    "video_id": "2962160296",
-    "view_count": 539,
-    "vod_offset": 11814
+    "score": 778.2,
+    "is_featured": true,
+    "found_at": "2026-12-26T05:47:53Z"
    },
    {
     "broadcaster_id": "217377982",
@@ -1566,6 +1506,26 @@
     "vod_offset": 16182
    },
    {
+    "id": "CovertSaltyRuffNerfBlueBlaster-tjc8HPVxtPwr9X0g",
+    "url": "https://www.twitch.tv/aryssa614/clip/CovertSaltyRuffNerfBlueBlaster-tjc8HPVxtPwr9X0g",
+    "broadcaster_id": "158439553",
+    "broadcaster_name": "Aryssa614",
+    "creator_name": "BayanW",
+    "video_id": "2968489806",
+    "vod_offset": 12976,
+    "title": "Massive jiggle physics",
+    "view_count": 446,
+    "created_at": "2026-12-25T18:46:21Z",
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5a03dcfa-6a68-4386-b35b-0cf73e26fe13/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "duration": 40.5,
+    "language": "en",
+    "lang": "en",
+    "lang_src": "tag",
+    "score": 749.2,
+    "is_featured": true,
+    "found_at": "2026-12-26T05:47:53Z"
+   },
+   {
     "broadcaster_id": "237528876",
     "broadcaster_name": "PaigeTheWitch",
     "created_at": "2026-12-24T00:21:04Z",
@@ -1604,6 +1564,46 @@
     "video_id": "2964692191",
     "view_count": 533,
     "vod_offset": 5028
+   },
+   {
+    "broadcaster_id": "206990465",
+    "broadcaster_name": "catsen",
+    "created_at": "2026-12-22T05:52:31Z",
+    "creator_name": "shield_battery",
+    "duration": 53.3,
+    "found_at": "2026-12-22T19:36:50Z",
+    "id": "AmorphousPlacidFrogSmoocherZ-xDg36MaV8iEUW9kJ",
+    "is_featured": false,
+    "lang": "en",
+    "lang_src": "tag",
+    "language": "en",
+    "score": 702.4,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/54df6e1e-0600-4803-8f30-ef7e00aa9e76/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "0/4 Relationship, Yeah Sure",
+    "url": "https://www.twitch.tv/catsen/clip/AmorphousPlacidFrogSmoocherZ-xDg36MaV8iEUW9kJ",
+    "video_id": "2965548848",
+    "view_count": 571,
+    "vod_offset": 8090
+   },
+   {
+    "broadcaster_id": "189152381",
+    "broadcaster_name": "Samwitch",
+    "created_at": "2026-12-19T17:33:32Z",
+    "creator_name": "NicholasJT",
+    "duration": 60,
+    "found_at": "2026-12-20T04:54:45Z",
+    "id": "SucculentBlindingDugongMikeHogu-51n7EXhorJ0NaRmC",
+    "is_featured": false,
+    "lang": "en",
+    "lang_src": "tag",
+    "language": "en",
+    "score": 701.6,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/732d91df-dc44-4b9d-968e-415d7a1a0ad7/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "look away!",
+    "url": "https://www.twitch.tv/samwitch/clip/SucculentBlindingDugongMikeHogu-51n7EXhorJ0NaRmC",
+    "video_id": "2961830455",
+    "view_count": 569,
+    "vod_offset": 11636
    }
   ]
  }
