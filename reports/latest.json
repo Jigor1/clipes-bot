@@ -1,29 +1,49 @@
 {
- "quando": "2026-12-27T05:39:24Z",
+ "quando": "2026-12-27T18:02:16Z",
  "categoria": "Grand Theft Auto VI",
  "game_id": "1867279146",
  "janela_h": 24,
  "log": [
-  "categoria: 793 clipes",
-  "lives pt ao vivo: 308; suspeitos pelo titulo: 0",
-  "clipes extras de streamers BR: 57",
-  "idioma checado pelo audio: 0 clipes"
+  "categoria: 799 clipes",
+  "lives pt ao vivo: 447; suspeitos pelo titulo: 0",
+  "clipes extras de streamers BR: 53",
+  "idioma checado pelo audio: 2 clipes"
  ],
  "stats": {
   "pt": {
    "novos": 7,
-   "no_banco": 147,
-   "minutos_no_banco": 88.9
+   "no_banco": 151,
+   "minutos_no_banco": 90.2
   },
   "en": {
-   "novos": 25,
-   "no_banco": 404,
-   "minutos_no_banco": 240.5
+   "novos": 26,
+   "no_banco": 390,
+   "minutos_no_banco": 234.4
   }
  },
  "api_calls": 167,
  "top": {
   "pt": [
+   {
+    "id": "BeautifulRoundSproutSMOrc-LOJ10RpwK6MWq87C",
+    "url": "https://www.twitch.tv/tvgnobrega/clip/BeautifulRoundSproutSMOrc-LOJ10RpwK6MWq87C",
+    "broadcaster_id": "577880510",
+    "broadcaster_name": "TvgNobrega",
+    "creator_name": "pablocazeca",
+    "video_id": "2969571565",
+    "vod_offset": 5593,
+    "title": "O carro virou uma bola kkkkkkkkk",
+    "view_count": 1422,
+    "created_at": "2026-12-26T21:29:56Z",
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c7be07d5-d8cc-4229-9217-3649149f0c44/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "duration": 46.3,
+    "language": "pt",
+    "lang": "pt",
+    "lang_src": "streamer(tag)",
+    "score": 1800.5,
+    "is_featured": false,
+    "found_at": "2026-12-27T18:02:16Z"
+   },
    {
     "broadcaster_id": "577880510",
     "broadcaster_name": "TvgNobrega",
@@ -787,25 +807,6 @@
     "url": "https://www.twitch.tv/tioorochitwitch/clip/MoldyPlayfulWaffleTF2John-e1aeggDctT_WW0Ug",
     "video_id": "",
     "view_count": 42
-   },
-   {
-    "broadcaster_id": "642311180",
-    "broadcaster_name": "Akemy_Sama",
-    "created_at": "2026-12-22T01:44:38Z",
-    "creator_name": "Ricardo_hue",
-    "duration": 18.6,
-    "found_at": "2026-12-22T19:36:50Z",
-    "id": "BlazingSpookyVultureOhMyDog-vRYGsFJQ93xdVt46",
-    "is_featured": false,
-    "lang": "pt",
-    "lang_src": "streamer(tag)",
-    "language": "pt",
-    "score": 52.1,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a51a20eb-d7cb-4fac-b930-fdbab0043f4b/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "fazer certo",
-    "url": "https://www.twitch.tv/akemy_sama/clip/BlazingSpookyVultureOhMyDog-vRYGsFJQ93xdVt46",
-    "video_id": "",
-    "view_count": 40
    }
   ],
   "en": [
@@ -988,24 +989,44 @@
     "view_count": 1092
    },
    {
-    "id": "VibrantBlueKathyTF2John-au5IeoMWuFaz-KVJ",
-    "url": "https://www.twitch.tv/berticuss/clip/VibrantBlueKathyTF2John-au5IeoMWuFaz-KVJ",
     "broadcaster_id": "179896802",
     "broadcaster_name": "Berticuss",
-    "creator_name": "call_me_ferpection",
-    "video_id": "2969198365",
-    "vod_offset": 15317,
-    "title": "berts custom gun skin",
-    "view_count": 995,
     "created_at": "2026-12-26T14:58:49Z",
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3a59cfc0-bc09-4648-8637-a0394e04d646/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "creator_name": "call_me_ferpection",
     "duration": 26,
+    "found_at": "2026-12-27T05:39:24Z",
+    "id": "VibrantBlueKathyTF2John-au5IeoMWuFaz-KVJ",
+    "is_featured": false,
+    "lang": "en",
+    "lang_src": "tag",
+    "language": "en",
+    "score": 1353.0,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3a59cfc0-bc09-4648-8637-a0394e04d646/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "berts custom gun skin",
+    "url": "https://www.twitch.tv/berticuss/clip/VibrantBlueKathyTF2John-au5IeoMWuFaz-KVJ",
+    "video_id": "2969198365",
+    "view_count": 995,
+    "vod_offset": 15317
+   },
+   {
+    "id": "UnsightlyDeafFloofPeteZaroll-u9yKv1cjx8BwTLUe",
+    "url": "https://www.twitch.tv/xalisa/clip/UnsightlyDeafFloofPeteZaroll-u9yKv1cjx8BwTLUe",
+    "broadcaster_id": "948558483",
+    "broadcaster_name": "xAlisa",
+    "creator_name": "Code_LyokoWarriorCHAD",
+    "video_id": "2965690474",
+    "vod_offset": 21724,
+    "title": "o",
+    "view_count": 447,
+    "created_at": "2026-12-27T17:05:49Z",
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/997bffc7-d83d-4172-b4e4-237d47c2085e/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "duration": 52.2,
     "language": "en",
     "lang": "en",
     "lang_src": "tag",
-    "score": 1353.0,
+    "score": 1341.0,
     "is_featured": false,
-    "found_at": "2026-12-27T05:39:24Z"
+    "found_at": "2026-12-27T18:02:16Z"
    },
    {
     "broadcaster_id": "78738197",
@@ -1106,26 +1127,6 @@
     "video_id": "2965179981",
     "view_count": 869,
     "vod_offset": 9840
-   },
-   {
-    "broadcaster_id": "161737008",
-    "broadcaster_name": "kyootbot",
-    "created_at": "2026-12-20T06:01:44Z",
-    "creator_name": "MaxPower9002",
-    "duration": 12.3,
-    "found_at": "2026-12-20T17:17:57Z",
-    "id": "ColorfulTalentedChickpeaPanicBasket-iybEzIWowWqgsl-M",
-    "is_featured": false,
-    "lang": "en",
-    "lang_src": "tag",
-    "language": "en",
-    "score": 1026.5,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/21fcf3d8-2ec2-4bd5-a24a-01812977286f/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "Elite level parking",
-    "url": "https://www.twitch.tv/kyootbot/clip/ColorfulTalentedChickpeaPanicBasket-iybEzIWowWqgsl-M",
-    "video_id": "2963618235",
-    "view_count": 831,
-    "vod_offset": 8223
    },
    {
     "broadcaster_id": "208462442",
@@ -1466,26 +1467,6 @@
     "vod_offset": 6347
    },
    {
-    "broadcaster_id": "464828410",
-    "broadcaster_name": "PERSEPHANII",
-    "created_at": "2026-12-20T07:00:03Z",
-    "creator_name": "1_MOOR",
-    "duration": 34.9,
-    "found_at": "2026-12-20T17:17:57Z",
-    "id": "FurryIntelligentCoffeeSeemsGood-Pd8SjCM8eOvDWw5b",
-    "is_featured": false,
-    "lang": "en",
-    "lang_src": "tag",
-    "language": "en",
-    "score": 759.2,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3f07ccaf-f4a6-4f51-8656-a54142557b07/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "W fit",
-    "url": "https://www.twitch.tv/persephanii/clip/FurryIntelligentCoffeeSeemsGood-Pd8SjCM8eOvDWw5b",
-    "video_id": "2963597063",
-    "view_count": 610,
-    "vod_offset": 262
-   },
-   {
     "broadcaster_id": "82350088",
     "broadcaster_name": "nyanners",
     "created_at": "2026-12-23T02:40:13Z",
@@ -1604,6 +1585,26 @@
     "video_id": "2965548848",
     "view_count": 571,
     "vod_offset": 8090
+   },
+   {
+    "broadcaster_id": "198758158",
+    "broadcaster_name": "parkenharbor",
+    "created_at": "2026-12-23T01:11:43Z",
+    "creator_name": "ImNotDeivid",
+    "duration": 54,
+    "found_at": "2026-12-23T05:56:32Z",
+    "id": "AliveFunKimchi4Head-LuvysrYMg0m2nqdM",
+    "is_featured": false,
+    "lang": "en",
+    "lang_src": "tag",
+    "language": "en",
+    "score": 685.6,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/33b8cf68-b1bf-474d-9abb-d9ad5156a6b7/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "just a normal interaction",
+    "url": "https://www.twitch.tv/parkenharbor/clip/AliveFunKimchi4Head-LuvysrYMg0m2nqdM",
+    "video_id": "2966276984",
+    "view_count": 526,
+    "vod_offset": 5969
    }
   ]
  }
