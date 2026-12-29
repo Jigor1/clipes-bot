@@ -1,27 +1,27 @@
 {
- "quando": "2026-12-29T07:00:05Z",
+ "quando": "2026-12-29T19:55:28Z",
  "categoria": "Grand Theft Auto VI",
  "game_id": "1867279146",
  "janela_h": 24,
  "log": [
-  "categoria: 799 clipes",
-  "lives pt ao vivo: 131; suspeitos pelo titulo: 1",
-  "clipes extras de streamers BR: 42",
-  "idioma checado pelo audio: 1 clipes"
+  "categoria: 795 clipes",
+  "lives pt ao vivo: 366; suspeitos pelo titulo: 1",
+  "clipes extras de streamers BR: 132",
+  "idioma checado pelo audio: 2 clipes"
  ],
  "stats": {
   "pt": {
-   "novos": 10,
-   "no_banco": 148,
-   "minutos_no_banco": 88.0
+   "novos": 17,
+   "no_banco": 155,
+   "minutos_no_banco": 93.3
   },
   "en": {
-   "novos": 26,
-   "no_banco": 349,
-   "minutos_no_banco": 205.0
+   "novos": 31,
+   "no_banco": 350,
+   "minutos_no_banco": 207.5
   }
  },
- "api_calls": 165,
+ "api_calls": 167,
  "top": {
   "pt": [
    {
@@ -518,6 +518,25 @@
     "view_count": 125
    },
    {
+    "broadcaster_id": "780819591",
+    "broadcaster_name": "dj_luks1809",
+    "created_at": "2026-12-28T22:20:58Z",
+    "creator_name": "dj_luks1809",
+    "duration": 30,
+    "found_at": "2026-12-29T07:00:05Z",
+    "id": "MoldyResoluteShrewTBCheesePull-QRuzBwuTY5Z9fkl6",
+    "is_featured": false,
+    "lang": "pt",
+    "lang_src": "streamer(tag)",
+    "language": "pt",
+    "score": 154.3,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8007ef23-8f2c-4089-bab7-3dd27ae70c2a/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "mds, ong *o*",
+    "url": "https://www.twitch.tv/dj_luks1809/clip/MoldyResoluteShrewTBCheesePull-QRuzBwuTY5Z9fkl6",
+    "video_id": "",
+    "view_count": 123
+   },
+   {
     "broadcaster_id": "577880510",
     "broadcaster_name": "TvgNobrega",
     "created_at": "2026-12-25T23:31:05Z",
@@ -577,6 +596,25 @@
     "view_count": 101
    },
    {
+    "broadcaster_id": "52614128",
+    "broadcaster_name": "TheDarkness",
+    "created_at": "2026-12-29T00:14:13Z",
+    "creator_name": "miranha_sa",
+    "duration": 60,
+    "found_at": "2026-12-29T07:00:05Z",
+    "id": "CaringHilariousShingleSaltBae-EnzedrJW2C6XpK6X",
+    "is_featured": false,
+    "lang": "pt",
+    "lang_src": "streamer(tag)",
+    "language": "pt",
+    "score": 113.6,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9843d0e9-1a08-4925-a88c-805b72b77bd2/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "Clipado por @cristottiano",
+    "url": "https://www.twitch.tv/thedarkness/clip/CaringHilariousShingleSaltBae-EnzedrJW2C6XpK6X",
+    "video_id": "",
+    "view_count": 89
+   },
+   {
     "broadcaster_id": "836922887",
     "broadcaster_name": "JadeCanhao",
     "created_at": "2026-12-22T22:37:46Z",
@@ -614,26 +652,6 @@
     "video_id": "2970409050",
     "view_count": 85,
     "vod_offset": 24993
-   },
-   {
-    "broadcaster_id": "249250753",
-    "broadcaster_name": "giuliapergentino",
-    "created_at": "2026-12-22T12:52:33Z",
-    "creator_name": "vicktor_io",
-    "duration": 12,
-    "found_at": "2026-12-22T19:36:50Z",
-    "id": "PunchyNastyLardRalpherZ-VTs-Qiv8S16VLJyj",
-    "is_featured": false,
-    "lang": "pt",
-    "lang_src": "streamer(tag)",
-    "language": "pt",
-    "score": 103.9,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d977545b-f029-44a1-a0b9-c838d09a36fd/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "Jogo lindo",
-    "url": "https://www.twitch.tv/giuliapergentino/clip/PunchyNastyLardRalpherZ-VTs-Qiv8S16VLJyj",
-    "video_id": "2938861519",
-    "view_count": 79,
-    "vod_offset": 14481
    },
    {
     "broadcaster_id": "544241532",
@@ -674,6 +692,26 @@
     "view_count": 68
    },
    {
+    "broadcaster_id": "1419472634",
+    "broadcaster_name": "xhakinha",
+    "created_at": "2026-12-28T23:18:31Z",
+    "creator_name": "0brun0ferreira",
+    "duration": 30,
+    "found_at": "2026-12-29T07:00:05Z",
+    "id": "LovelyAffluentShallotFeelsBadMan-ZdV7srt13HjRn9VE",
+    "is_featured": false,
+    "lang": "pt",
+    "lang_src": "streamer(tag)",
+    "language": "pt",
+    "score": 78.4,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a2a79b91-0486-45c5-b371-07f57a8e2bf5/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "molejo",
+    "url": "https://www.twitch.tv/xhakinha/clip/LovelyAffluentShallotFeelsBadMan-ZdV7srt13HjRn9VE",
+    "video_id": "2971636586",
+    "view_count": 62,
+    "vod_offset": 218
+   },
+   {
     "broadcaster_id": "544241532",
     "broadcaster_name": "MahMoojen",
     "created_at": "2026-12-22T21:59:07Z",
@@ -691,46 +729,6 @@
     "url": "https://www.twitch.tv/mahmoojen/clip/SullenCleanTarsierDAESuppy-lGwzznAMxiPE2B69",
     "video_id": "",
     "view_count": 61
-   },
-   {
-    "broadcaster_id": "210670687",
-    "broadcaster_name": "MorgamiX",
-    "created_at": "2026-12-22T12:33:00Z",
-    "creator_name": "WizeBot",
-    "duration": 60,
-    "found_at": "2026-12-22T19:36:50Z",
-    "id": "AggressiveAggressiveButterflyBibleThump-P2TakWRJ5t6kV86C",
-    "is_featured": false,
-    "lang": "pt",
-    "lang_src": "tag",
-    "language": "pt",
-    "score": 75.9,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/161d702a-3a8e-4fa1-b53d-19308dcaa151/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "WzBot CLIP | GTA 6 / A SAGA CONTINUA / GAMEPLAY (by batat00n)",
-    "url": "https://www.twitch.tv/morgamix/clip/AggressiveAggressiveButterflyBibleThump-P2TakWRJ5t6kV86C",
-    "video_id": "2965747206",
-    "view_count": 58,
-    "vod_offset": 4574
-   },
-   {
-    "broadcaster_id": "54291005",
-    "broadcaster_name": "TheTji",
-    "created_at": "2026-12-22T19:00:57Z",
-    "creator_name": "TheTji",
-    "duration": 60,
-    "found_at": "2026-12-23T05:56:32Z",
-    "id": "SolidSnappySwordWutFace-nKUG6Yxbv-V1iB8j",
-    "is_featured": false,
-    "lang": "pt",
-    "lang_src": "streamer(tag)",
-    "language": "pt",
-    "score": 71.4,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/81952314-cb7d-478d-b63f-1fdeae5e0700/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "driving excelente",
-    "url": "https://www.twitch.tv/thetji/clip/SolidSnappySwordWutFace-nKUG6Yxbv-V1iB8j",
-    "video_id": "2965822652",
-    "view_count": 58,
-    "vod_offset": 8717
    },
    {
     "broadcaster_id": "828093255",
@@ -751,6 +749,25 @@
     "video_id": "2968739794",
     "view_count": 52,
     "vod_offset": 17446
+   },
+   {
+    "broadcaster_id": "37336389",
+    "broadcaster_name": "Boj9",
+    "created_at": "2026-12-28T22:44:23Z",
+    "creator_name": "InstantClipsBot",
+    "duration": 30,
+    "found_at": "2026-12-29T07:00:05Z",
+    "id": "BelovedBlazingMoonAMPTropPunch-oXzANto6i-Ua5q05",
+    "is_featured": false,
+    "lang": "pt",
+    "lang_src": "streamer(tag)",
+    "language": "pt",
+    "score": 69.2,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0cc4cdb5-df5a-4044-b224-9fb3930c7952/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "WE GOT HIM",
+    "url": "https://www.twitch.tv/boj9/clip/BelovedBlazingMoonAMPTropPunch-oXzANto6i-Ua5q05",
+    "video_id": "",
+    "view_count": 55
    },
    {
     "broadcaster_id": "544241532",
@@ -789,26 +806,6 @@
     "url": "https://www.twitch.tv/vellmora/clip/VivaciousWrongCroissantNononoCat-mxKFV7rPN0kku9ev",
     "video_id": "",
     "view_count": 48
-   },
-   {
-    "id": "LovelyAffluentShallotFeelsBadMan-ZdV7srt13HjRn9VE",
-    "url": "https://www.twitch.tv/xhakinha/clip/LovelyAffluentShallotFeelsBadMan-ZdV7srt13HjRn9VE",
-    "broadcaster_id": "1419472634",
-    "broadcaster_name": "xhakinha",
-    "creator_name": "0brun0ferreira",
-    "video_id": "2971636586",
-    "vod_offset": 218,
-    "title": "molejo",
-    "view_count": 40,
-    "created_at": "2026-12-28T23:18:31Z",
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a2a79b91-0486-45c5-b371-07f57a8e2bf5/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "duration": 30,
-    "language": "pt",
-    "lang": "pt",
-    "lang_src": "streamer(tag)",
-    "score": 64.8,
-    "is_featured": false,
-    "found_at": "2026-12-29T07:00:05Z"
    }
   ],
   "en": [
@@ -1009,26 +1006,6 @@
     "video_id": "2969384579",
     "view_count": 815,
     "vod_offset": 877
-   },
-   {
-    "broadcaster_id": "208462442",
-    "broadcaster_name": "Arckon",
-    "created_at": "2026-12-22T16:29:49Z",
-    "creator_name": "neverhighagain",
-    "duration": 45,
-    "found_at": "2026-12-22T19:36:50Z",
-    "id": "AlluringLivelyDragonfruitCclamChamp-o3rBz2DNt_OCT9V_",
-    "is_featured": false,
-    "lang": "en",
-    "lang_src": "tag",
-    "language": "en",
-    "score": 1010.8,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e8775dc5-d524-4735-95f2-978c32b1cbe3/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "Chat-Reaktion",
-    "url": "https://www.twitch.tv/arckon/clip/AlluringLivelyDragonfruitCclamChamp-o3rBz2DNt_OCT9V_",
-    "video_id": "2965884579",
-    "view_count": 728,
-    "vod_offset": 3770
    },
    {
     "broadcaster_id": "88084663",
@@ -1330,6 +1307,25 @@
     "vod_offset": 1336
    },
    {
+    "id": "BelovedNiceWaterStoneLightning-JCCW04C7MLwd6obB",
+    "url": "https://www.twitch.tv/vinesauce/clip/BelovedNiceWaterStoneLightning-JCCW04C7MLwd6obB",
+    "broadcaster_id": "25725272",
+    "broadcaster_name": "Vinesauce",
+    "creator_name": "EdenDestruction",
+    "video_id": "",
+    "title": "the perfect escape",
+    "view_count": 526,
+    "created_at": "2026-12-29T06:56:37Z",
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/de49d94b-8111-4461-bfec-a4c9e9a6054e/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "duration": 30,
+    "language": "en",
+    "lang": "en",
+    "lang_src": "tag",
+    "score": 736.7,
+    "is_featured": false,
+    "found_at": "2026-12-29T19:55:28Z"
+   },
+   {
     "broadcaster_id": "158439553",
     "broadcaster_name": "Aryssa614",
     "created_at": "2026-12-25T18:20:45Z",
@@ -1390,26 +1386,6 @@
     "vod_offset": 5969
    },
    {
-    "broadcaster_id": "190695830",
-    "broadcaster_name": "schpood",
-    "created_at": "2026-12-22T16:36:23Z",
-    "creator_name": "maxiens",
-    "duration": 30,
-    "found_at": "2026-12-22T19:36:50Z",
-    "id": "OilyJazzyArugulaDoritosChip-n9-x8SdSQzNetFI4",
-    "is_featured": false,
-    "lang": "en",
-    "lang_src": "tag",
-    "language": "en",
-    "score": 681.7,
-    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0698ac64-3a3c-4814-8a76-b9c81d39b061/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "title": "HOLYY",
-    "url": "https://www.twitch.tv/schpood/clip/OilyJazzyArugulaDoritosChip-n9-x8SdSQzNetFI4",
-    "video_id": "2965925432",
-    "view_count": 490,
-    "vod_offset": 710
-   },
-   {
     "broadcaster_id": "189152381",
     "broadcaster_name": "Samwitch",
     "created_at": "2026-12-23T21:15:09Z",
@@ -1468,6 +1444,26 @@
     "video_id": "2964494770",
     "view_count": 490,
     "vod_offset": 8030
+   },
+   {
+    "broadcaster_id": "169164648",
+    "broadcaster_name": "GoOffKings",
+    "created_at": "2026-12-29T02:00:06Z",
+    "creator_name": "onyx545",
+    "duration": 10.2,
+    "found_at": "2026-12-29T07:00:05Z",
+    "id": "RoughPluckyBobaSoonerLater-eOwIusHxcPOy5tqN",
+    "is_featured": false,
+    "lang": "en",
+    "lang_src": "tag",
+    "language": "en",
+    "score": 663.6,
+    "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/82c5aa3f-1949-4bc0-94d4-5f2dd247d70e/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "title": "bird",
+    "url": "https://www.twitch.tv/gooffkings/clip/RoughPluckyBobaSoonerLater-eOwIusHxcPOy5tqN",
+    "video_id": "2971725940",
+    "view_count": 510,
+    "vod_offset": 3498
    },
    {
     "broadcaster_id": "1524266395",
